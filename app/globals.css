@@ -625,3 +625,8 @@ body{color:var(--ink);background:#fff}
 .engagement-process li strong{font-size:13px;color:#102f43;margin-bottom:6px}
 .engagement-process li span{font-size:12px;line-height:1.65;color:#617580}
 @media(max-width:760px){.editorial-header{height:64px}.editorial-hero{padding:58px 24px}.editorial-hero h1{letter-spacing:-1px}.editorial-content{padding:42px 20px 55px}.expanded-case{grid-template-columns:42px 1fr;gap:12px}.expanded-case-grid{grid-template-columns:1fr;gap:14px}.insight-intro{display:block}.insight-intro p{margin-top:12px}.insight-grid,.engagement-detail-grid{grid-template-columns:1fr}.engagement-process ol{grid-template-columns:1fr;gap:15px}.expanded-case h2{font-size:23px}}
+
+.footer-links{display:flex;flex-wrap:wrap;gap:17px;margin:15px 0}
+.footer-links a{font-size:11px;color:#d0e0e2;text-decoration:none}
+.footer-links a:hover{color:#a4ed39}
+@media(max-width:720px){.footer-links{gap:12px}}
