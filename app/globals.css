@@ -590,7 +590,7 @@ body{color:var(--ink);background:#fff}
 .expanded-case-main>span,.engagement-detail>span{font-size:9px;letter-spacing:1.5px;color:#16803c;font-weight:800}
 .expanded-case h2{font-size:28px;color:#102f43;margin:10px 0}
 .expanded-case-summary{max-width:850px;font-size:15px;line-height:1.7;color:#596f7b}
-.expanded-case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:22px}
+.expanded-case-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 28px;margin-top:24px}.expanded-case-grid>div{padding-top:14px;border-top:1px solid #e4eceb}.expanded-case-grid h3{font-size:12px;letter-spacing:.2px;color:#102f43;margin:0 0 8px}.expanded-case-grid p{font-size:12px;line-height:1.75;color:#617580;margin:0}
 .expanded-case-grid h3{font-size:13px;color:#102f43;margin:0 0 8px}
 .expanded-case-grid p{font-size:12px;line-height:1.7;color:#617580;margin:0}
 .expanded-case-tools{margin-top:19px;font-size:11px;font-weight:750;color:#16803c}
