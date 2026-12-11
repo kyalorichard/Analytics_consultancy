@@ -37,7 +37,7 @@ const [consent,setConsent]=useState(false);
 const submit=async(e:React.FormEvent<HTMLFormElement>)=>{
 e.preventDefault();if(submitting)return;setSubmitting(true);setSubmitStatus(null);
 try{const response=await fetch("/api/enquiries",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({...form,website,consent})});const result=await response.json();if(!response.ok)throw new Error(result.error||"We could not submit your enquiry. Please try again.");
-setSubmitStatus({kind:"success",message:result.notificationSent?"Thank you. Your enquiry has been received. A confirmation notification has been sent.":"Thank you. Your enquiry has been securely received. Email notification is pending; you do not need to submit it again."});
+setSubmitStatus({kind:"success",message:result.notificationSent?"Thank you. Your enquiry has been received. A notification has been sent to the consultancy team.":"Thank you. Your enquiry has been securely received. Email notification is pending; you do not need to submit it again."});
 setForm({name:"",email:"",organisation:"",service:"AI & Machine Learning",message:""});setWebsite("");setConsent(false);
 }catch(error){setSubmitStatus({kind:"error",message:error instanceof Error?error.message:"Something went wrong. Please try again shortly."});}finally{setSubmitting(false);}
 };
