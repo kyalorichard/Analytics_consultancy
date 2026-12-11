@@ -646,3 +646,20 @@ body{color:var(--ink);background:#fff}
 .delivery-callout a{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;padding:11px 15px;border-radius:24px;background:#a4ed39;color:#092b34;text-decoration:none;font-size:11px;font-weight:800}
 @media(max-width:950px){.delivery-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.delivery-steps{grid-template-columns:1fr}.delivery-callout{align-items:flex-start;flex-direction:column;gap:14px}.delivery-callout a{white-space:normal}}
+
+
+/* Dual-market positioning and stronger homepage founder credentials */
+.audience-section{background:#f1f6f5}
+.audience-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px;margin-top:32px}
+.audience-grid article{display:flex;flex-direction:column;align-items:flex-start;min-height:280px;padding:25px;background:#fff;border:1px solid #dce7e6;border-radius:13px;box-shadow:0 8px 24px #0b304508}
+.audience-icon{display:flex;width:46px;height:46px;align-items:center;justify-content:center;border-radius:12px;background:#e9f3ef;color:#168b57;margin-bottom:20px}
+.audience-grid article>span{font-size:9px;letter-spacing:1.4px;color:#168b57;font-weight:800}
+.audience-grid h3{font-size:19px;line-height:1.3;color:#102f43;margin:12px 0 9px}
+.audience-grid p{font-size:12px;line-height:1.75;color:#617580;margin:0 0 20px}
+.audience-grid a{display:inline-flex;align-items:center;gap:7px;margin-top:auto;color:#087b59;font-size:11px;font-weight:750;text-decoration:none}
+.about-credentials{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:22px 0}
+.about-credentials>div{display:flex;flex-direction:column;gap:5px;padding:13px;border:1px solid #dce7e6;border-radius:9px;background:#ffffff80}
+.about-credentials strong{font-size:18px;color:#168b57}
+.about-credentials span{font-size:10px;line-height:1.45;color:#617580}
+@media(max-width:850px){.audience-grid{grid-template-columns:1fr}.audience-grid article{min-height:0}}
+@media(max-width:600px){.about-credentials{grid-template-columns:1fr}.about-credentials>div{flex-direction:row;align-items:center;gap:12px}.about-credentials strong{min-width:38px}}
