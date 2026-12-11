@@ -212,3 +212,13 @@ body{top:0!important}
  .floating-chat{right:14px;bottom:14px;padding:11px 14px}
 }
 @media(prefers-reduced-motion:reduce){.nav a:not(.nav-cta):after,.floating-chat{transition:none}}
+
+
+/* Direct WhatsApp contact alongside the enquiry-form chat CTA */
+.floating-actions{position:fixed;right:26px;bottom:24px;z-index:50;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.floating-actions .floating-chat{position:static}
+.floating-whatsapp{display:inline-flex;align-items:center;gap:9px;padding:12px 16px;background:#168653;color:#fff;border:1px solid #ffffff30;border-radius:999px;box-shadow:0 10px 28px #07182c35;font:700 12px var(--display);transition:transform .2s ease,box-shadow .2s ease}
+.floating-whatsapp:hover{transform:translateY(-3px);box-shadow:0 15px 34px #07182c45}
+.floating-whatsapp svg{flex:none}
+@media(max-width:700px){.floating-actions{right:14px;bottom:14px;gap:8px}.floating-whatsapp{padding:10px 14px}}
+@media(prefers-reduced-motion:reduce){.floating-whatsapp{transition:none}}
