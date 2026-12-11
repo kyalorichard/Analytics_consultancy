@@ -1,6 +1,6 @@
 import type {Metadata} from "next";
 import Link from "next/link";
-export const metadata:Metadata={title:"Engagement Models | RK Analytics Consultancy",description:"Consultancy assignments, technical advisory, research collaboration and analytical capacity development."};
+export const metadata:Metadata={title:"Engagement Models | RK Analytics Consultancy",description:"Consultancy assignments, technical advisory, research collaboration and analytical capacity development.",alternates:{canonical:"/engagements"}};
 const models=[
 {n:"01",title:"Consultancy assignments",for:"For organisations with a defined analytical or technical requirement.",detail:"A scoped assignment with agreed objectives, deliverables, responsibilities and timelines.",includes:["Problem definition and scoping","Data and methodological assessment","Analysis, modelling or digital development","Documented outputs and handover"]},
 {n:"02",title:"Technical advisory",for:"For teams that need specialist input, review or ongoing technical guidance.",detail:"Focused expert support to strengthen analytical decisions, research design, data architecture or model quality.",includes:["Methods and study-design review","Data strategy and architecture advice","Model and analytical quality review","Technical mentoring and recommendations"]},
