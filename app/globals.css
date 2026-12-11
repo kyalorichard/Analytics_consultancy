@@ -176,7 +176,7 @@ body{top:0!important}
 .project-visual:before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(5,20,36,.82),rgba(12,48,76,.28))}
 .project-visual .project-number,.project-visual .project-category,.project-art{z-index:1}
 .project-visual .project-art{transform:scale(.88)}
-.project-card:nth-of-type(1) .project-visual{background-image:url('https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=1200&q=82')}
+.project-card:nth-of-type(1) .project-visual{background-image:url('https://images.unsplash.com/photo-1710871329594-b962eb958bc9?auto=format&fit=crop&fm=jpg&q=82&w=1200')}
 .project-card:nth-of-type(2) .project-visual{background-image:url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=82')}
 .project-card:nth-of-type(3) .project-visual{background-image:url('https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=82')}
 .project-card:nth-of-type(4) .project-visual{background-image:url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=82')}
