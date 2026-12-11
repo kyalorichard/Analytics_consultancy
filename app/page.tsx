@@ -1,7 +1,7 @@
 "use client";
 import {useEffect,useState} from "react";
 import GoogleTranslate from "../components/GoogleTranslate";
-import {ArrowUpRight,Pause,Play,BrainCircuit,ChartNoAxesCombined,Globe2,Layers3,Menu,X,Database,FlaskConical,Code2,Mail,Linkedin,Github,ChevronRight,Sparkles,Workflow,MapPinned} from "lucide-react";
+import {ArrowUpRight,Pause,Play,BrainCircuit,ChartNoAxesCombined,Globe2,Layers3,Menu,X,Database,FlaskConical,Code2,Mail,Github,ChevronRight,Sparkles,Workflow,MapPinned} from "lucide-react";
 const services=[
 {icon:BrainCircuit,no:"01",title:"Artificial Intelligence & Machine Learning",desc:"Predictive modelling, classification, forecasting and explainable AI systems that translate complex patterns into operational intelligence.",tags:["Predictive AI","AutoML","Explainable AI"]},
 {icon:ChartNoAxesCombined,no:"02",title:"Advanced Statistical Analytics",desc:"Experimental design, statistical inference, longitudinal analysis, mixed-effects models and rigorous evidence generation.",tags:["Statistical modelling","Causal analysis","Research methods"]},
@@ -31,7 +31,7 @@ useEffect(()=>{if(heroRotationPaused)return;const timer=window.setInterval(()=>s
 useEffect(()=>{const timer=window.setInterval(()=>setHeroBackgroundIndex(current=>(current+1+Math.floor(Math.random()*3))%4),9000);return()=>window.clearInterval(timer);},[]);
 const [form,setForm]=useState({name:"",email:"",organisation:"",service:"AI & Machine Learning",message:""});
 
-const nav=[["Services","#services"],["Portfolio","#work"],["Approach","#approach"],["About","#about"],["Contact","#contact"]];
+const nav=[["Services","#services"],["Portfolio","#work"],["Approach","#approach"],["About","#about"],["FAQ","#faq"],["Contact","#contact"]];
 const [submitting,setSubmitting]=useState(false);
 const [submitStatus,setSubmitStatus]=useState<{kind:"success"|"error";message:string}|null>(null);
 const [website,setWebsite]=useState("");
