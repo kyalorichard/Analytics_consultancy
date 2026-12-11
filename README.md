@@ -12,6 +12,9 @@ A premium responsive consultancy website built with Next.js, React and TypeScrip
 - Business intelligence and dashboards
 - NLP, LLMs and intelligent applications
 
+## Portfolio case studies
+The website includes six concise case-study summaries covering methane phenotype analytics, date-palm suitability modelling, Central Asian soil-erosion assessment, sheep and goat phenotypic analytics, early-warning text analytics, and predictive health analytics. Descriptions are intentionally method- and deliverable-focused; client-sensitive details and quantitative results should be published only after verification and approval.
+
 ## Local development
 ```bash
 npm install
