@@ -21,7 +21,7 @@ const projects=[
 ];
 const heroSlides=[
 {image:"https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1500&q=88",label:"Agriculture & food systems"},
-{image:"https://images.unsplash.com/photo-1710871329594-b962eb958bc9?auto=format&fit=crop&w=1500&q=88",label:"Livestock & methane research"},
+{image:"https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1500&q=88",label:"Data science & analytics"},
 {image:"https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1500&q=88",label:"Satellite & geospatial intelligence"},
 {image:"https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1500&q=88",label:"Climate resilience & landscapes"},
 {image:"https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=1500&q=88",label:"Sustainable agriculture & ecosystems"}
