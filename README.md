@@ -23,7 +23,7 @@ The contact form posts to a server-side Next.js API route. Enquiries are stored 
 1. Create a Supabase project and run `supabase/migrations/202612110001_create_enquiries.sql` in its SQL Editor.
 2. Create a Resend account, verify the sending domain, and configure the sender address.
 3. Copy `.env.example` to `.env.local` and fill in every value. Use a long random `RATE_LIMIT_SALT`.
-4. Add the same environment variables to the Vercel project (Preview and Production as appropriate), then redeploy.
+4. Add the required environment variables to the Vercel project (Preview and Production as appropriate), then redeploy. The default notification recipient is kyalorichard11@gmail.com; set CONTACT_TO_EMAIL in Vercel only if you want to override it.
 5. Submit a test enquiry and confirm that it appears in the private `enquiries` table and that the notification reaches `CONTACT_TO_EMAIL`.
 
 The Supabase service-role key is server-only and must never be added to client-side code or committed as a real secret. No public enquiry-listing or admin endpoint is exposed; manage submissions through the authenticated Supabase dashboard until a separately authenticated admin interface is built. Complete and review `/privacy`, including retention, deletion and contact details, before public launch.
@@ -45,7 +45,7 @@ npm start
 The application uses Next.js standalone output. It can be deployed to a suitable Node.js host, a VPS or Vercel. Hosting will be selected after production requirements are reviewed.
 
 ## Launch checklist
-1. Configure `CONTACT_TO_EMAIL` and `RESEND_FROM_EMAIL` in Vercel and verify the sending domain.
+1. Configure `RESEND_FROM_EMAIL` and `RESEND_API_KEY` in Vercel and verify the sending domain. The default enquiry recipient is kyalorichard11@gmail.com.
 2. Replace the generic LinkedIn URL with the correct profile URL.
 3. Add approved headshot, CV, publications and project screenshots.
 4. Confirm project descriptions; publish only verified metrics and approved materials.
