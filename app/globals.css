@@ -12,3 +12,38 @@
 .case-study p{font-size:11px;line-height:1.75;color:#68798b;margin:0}
 .project-stack{line-height:1.7}
 @media(min-width:701px){.project-content{padding:23px 25px 25px}.case-study{gap:15px}}
+
+/* Accessibility and usability refinements */
+.skip-link{position:fixed;top:10px;left:10px;z-index:1000;padding:12px 16px;background:#fff;color:#091729;border:2px solid #3678d5;border-radius:3px;font-weight:700;transform:translateY(-160%);transition:transform .15s}
+.skip-link:focus{transform:translateY(0)}
+:where(a,button,input,select,textarea,[tabindex]):focus-visible{outline:3px solid #2b83d6;outline-offset:3px}
+.site-header .nav a:focus-visible,.footer a:focus-visible{border-radius:2px}
+.menu-toggle{min-width:44px;min-height:44px;display:none;align-items:center;justify-content:center}
+.hero-motion-toggle{display:inline-flex;align-items:center;gap:7px;margin-top:12px;padding:8px 10px;border:1px solid #526b84;border-radius:3px;background:transparent;color:#c5d8e8;font-size:11px;cursor:pointer}
+.hero-motion-toggle:hover{background:#1b314b}
+.hero-indicators button{min-height:22px;position:relative}
+.hero-indicators button:after{content:"";position:absolute;inset:-7px 0}
+#main-content{scroll-margin-top:90px}
+.contact-form input,.contact-form select,.contact-form textarea{min-height:44px}
+.contact-form textarea{min-height:110px}
+@media(max-width:700px){.menu-toggle{display:flex}.nav a{min-height:44px;display:flex;align-items:center;padding:8px 2px}.nav .nav-cta{padding:12px 16px}.hero-motion-toggle{margin-top:10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+@media(prefers-contrast:more){.hero-lede,.hero-note,.hero-bottom,.contact-copy>p{color:#e2edf7}.section-head>p,.service-card p,.project-content p,.about p{color:#45566a}}
+
+/* Enquiry form and privacy page */
+.form-honeypot{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.consent-label{display:grid!important;grid-template-columns:20px 1fr;align-items:start;gap:10px!important;font-weight:400!important;line-height:1.6!important}
+.consent-label input{width:18px;height:18px;min-height:18px;margin:1px 0 0;accent-color:#286bb5}
+.consent-label a{color:#286bb5;text-decoration:underline;text-underline-offset:3px}
+.form-submit:disabled{opacity:.65;cursor:wait;transform:none}
+.form-error{margin-top:12px;color:#a52828;font-size:11px;line-height:1.6}
+.form-privacy-note{margin:12px 0 0!important;font-size:10px!important;color:#718092!important;line-height:1.6!important}
+.privacy-page{min-height:100vh;background:#f7f9fb;padding:64px 24px}
+.privacy-container{max-width:780px;margin:0 auto;background:#fff;padding:clamp(24px,5vw,56px);border:1px solid #e3e9ef}
+.privacy-back{display:inline-block;color:#286bb5;font-size:12px;margin-bottom:38px;text-decoration:underline;text-underline-offset:3px}
+.privacy-container h1{font:700 clamp(34px,5vw,48px)/1.15 var(--display);color:var(--navy);margin:0 0 20px}
+.privacy-container h2{font:700 18px var(--display);color:var(--navy);margin:30px 0 9px}
+.privacy-container p{font-size:14px;line-height:1.85;color:#58697b}
+.privacy-container .privacy-intro{font-size:16px}
+.privacy-container .privacy-draft{margin-top:36px;padding:12px;background:#fff6df;color:#76551b;font-size:12px}
+@media(max-width:700px){.privacy-page{padding:24px 14px}.privacy-container{padding:24px 20px}}
