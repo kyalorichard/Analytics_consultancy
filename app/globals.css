@@ -128,3 +128,11 @@ body{top:0!important}
 .research-note{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:26px;margin-top:30px;border-top:1px solid #e2e8ee;color:#627386;font-size:12px}
 @media(max-width:760px){.research-grid{grid-template-columns:1fr}.research-card{padding:24px}.research-note{align-items:flex-start;flex-direction:column;gap:12px}}
 @media(prefers-reduced-motion:reduce){.research-card{transition:none}.research-card:hover{transform:none}}
+
+/* Align research-card descriptions and tag rows across the research grid */
+@media(min-width:761px){
+  .research-card{display:flex;flex-direction:column;height:100%}
+  .research-card h3{min-height:50px}
+  .research-card p{min-height:74px}
+  .research-tags{margin-top:auto;padding-top:22px}
+}
