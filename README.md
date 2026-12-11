@@ -1,5 +1,41 @@
 # Richard Kyalo — Independent Data Science Consultancy
 
-Turning complex data into intelligent decisions.
+**Turning complex data into intelligent decisions.**
 
-This repository contains the source code for the consultancy website. Active development takes place on the `development` branch. Production releases are promoted to `main` after review.
+A premium responsive consultancy website built with Next.js, React and TypeScript.
+
+## Capabilities
+- Artificial intelligence and machine learning
+- Advanced statistical analytics
+- Geospatial analytics and Earth observation
+- Data engineering and infrastructure
+- Business intelligence and dashboards
+- NLP, LLMs and intelligent applications
+
+## Local development
+```bash
+npm install
+npm run dev
+```
+Open http://localhost:3000.
+
+## Production build
+```bash
+npm run build
+npm start
+```
+
+## Deployment
+The application uses Next.js standalone output. It can be deployed to a suitable Node.js host, a VPS or Vercel. Hosting will be selected after production requirements are reviewed.
+
+## Launch checklist
+1. Replace `CONTACT_EMAIL_PLACEHOLDER` in `app/page.tsx` with a confirmed business email.
+2. Replace the generic LinkedIn URL with the correct profile URL.
+3. Add approved headshot, CV, publications and project screenshots.
+4. Confirm project descriptions; publish only verified metrics and approved materials.
+5. Configure a secure contact API or form provider. The current form opens the visitor's email client and does not persist submissions.
+6. Configure the final domain, analytics, privacy notice and production environment.
+
+## Branch strategy
+- `development`: active implementation and review.
+- `main`: production-ready releases after review.
