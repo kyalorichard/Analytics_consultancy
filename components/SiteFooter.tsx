@@ -4,7 +4,7 @@ import {Github,Mail} from "lucide-react";
 export default function SiteFooter(){
   return <footer className="footer">
     <div className="container footer-main">
-      <Link href="/" className="brand footer-brand" aria-label="RK Analytics Consultancy home"><img className="brand-logo" src="/rk-logo.svg" alt="RK Analytics Consultancy"/></Link>
+      <Link href="/" className="brand footer-brand" aria-label="RK Analytics Consultancy home"><img className="brand-logo" src="/rk-logo-footer.svg" alt="RK Analytics Consultancy"/></Link>
       <p>Turning complex data into intelligent decisions.</p>
       <nav className="footer-links" aria-label="Footer resources">
         <Link href="/case-studies">Case studies</Link><Link href="/insights">Research insights</Link><Link href="/engagements">Engagement models</Link><Link href="/capability-statement" download>Capability statement</Link><Link href="/privacy">Privacy notice</Link>
