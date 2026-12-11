@@ -78,3 +78,15 @@ body{top:0!important}
 @keyframes heroBackgroundFade{from{opacity:0}to{opacity:.9}}
 @media(max-width:700px){@keyframes heroBackgroundFade{from{opacity:0}to{opacity:.44}}}
 @media(prefers-reduced-motion:reduce){.hero-image{animation:none}}
+
+
+/* Accessible custom language selector; Google Translate supplies translation only */
+.language-switcher{display:flex;align-items:center;gap:9px;margin-left:18px;white-space:nowrap}
+.language-label{font:9px var(--mono);letter-spacing:1px;color:#7b8998}
+.language-select{min-width:126px;min-height:36px;padding:7px 28px 7px 10px;border:1px solid #dce4ec;border-radius:3px;background:#fff;color:#24364b;font:11px var(--sans);cursor:pointer}
+#google_translate_element{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;left:-9999px!important}
+#google_translate_element .goog-te-gadget{font-size:0!important}
+.goog-te-banner-frame.skiptranslate{display:none!important}
+body{top:0!important}
+@media(max-width:900px){.language-switcher{margin-left:auto;margin-right:12px}}
+@media(max-width:700px){.language-switcher{margin-left:auto;margin-right:8px;gap:5px}.language-label{display:none}.language-select{min-width:112px;max-width:125px}}
