@@ -456,3 +456,46 @@ body{color:var(--ink);background:#fff}
 .hero-rotation-controls button:hover{background:#c0f878}
 @media(prefers-reduced-motion:reduce){.hero-showcase:before,.hero-showcase .hero-photo-land{animation:none}.hero-photo-land{transition:none}}
 @media(max-width:720px){.hero-rotation-controls{top:45px;right:4px}.hero-showcase:before{animation:none}}
+
+
+/* Full-width rotating background photography with restrained opacity */
+.hero-showcase{position:relative;isolation:isolate;overflow:hidden;background:#052b40}
+.hero-showcase .hero-background-photo{position:absolute;inset:0;z-index:0;background-size:cover;background-position:center 48%;opacity:.24;transform:scale(1.025);transition:opacity .8s ease,background-position .8s ease;animation:heroBackgroundFade .9s ease both}
+.hero-showcase .hero-background-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,28,43,.9) 0%,rgba(3,37,52,.76) 48%,rgba(3,36,48,.58) 100%),linear-gradient(0deg,rgba(2,28,42,.62),rgba(2,28,42,.1) 45%,rgba(2,28,42,.25))}
+@keyframes heroBackgroundFade{from{opacity:.12;transform:scale(1.045)}to{opacity:.24;transform:scale(1.025)}}
+.hero-showcase .hero-grid{z-index:1;opacity:.32}
+.hero-showcase:before{z-index:1}
+.hero-showcase:after{z-index:2;background:linear-gradient(90deg,rgba(3,31,47,.12),rgba(3,31,47,.03) 65%,rgba(3,31,47,.12))}
+.hero-showcase .hero-inner{z-index:3;display:block;min-height:760px;padding-top:78px;padding-bottom:150px}
+.hero-showcase .hero-copy{max-width:860px}
+.hero-showcase h1{max-width:850px}
+.hero-showcase .hero-lede{max-width:680px}
+.hero-pillars{max-width:780px}
+.hero-background-caption{position:absolute;z-index:4;right:5.5%;top:54px;display:flex;flex-direction:column;gap:7px;padding:12px 16px;border:1px solid #c9e8dc66;border-radius:9px;background:#062d40a8;color:#f0f8f4;backdrop-filter:blur(12px);box-shadow:0 12px 35px #00192333}
+.hero-background-caption>span:first-child{font:9px var(--mono);letter-spacing:1.5px;color:#a4ed39}
+.hero-background-caption strong{font-size:13px;font-weight:650}
+.hero-background-caption .hero-rotation-controls{position:static;display:flex;align-items:center;gap:9px;padding:0;border:0;background:transparent;box-shadow:none;backdrop-filter:none;font:10px var(--mono)}
+.hero-offer-strip-wide{position:absolute;z-index:5;right:5.5%;bottom:42px;width:min(570px,48%);padding:14px 10px}
+.hero-offer-strip-wide>div{gap:11px}
+.hero-offer-strip-wide span{font-size:12px}
+.hero-showcase .hero-bottom{z-index:4;bottom:17px}
+@media(max-width:1000px){.hero-showcase .hero-inner{display:block;padding-top:95px;padding-bottom:160px}.hero-showcase .hero-copy{max-width:760px}.hero-background-caption{right:4%;top:24px}.hero-offer-strip-wide{right:4%;width:58%;bottom:42px}}
+@media(max-width:720px){.hero-showcase .hero-inner{min-height:auto;padding-top:112px;padding-bottom:185px}.hero-showcase .hero-copy{max-width:100%}.hero-showcase h1{font-size:clamp(36px,9vw,47px)}.hero-showcase .hero-background-photo{background-position:58% center;opacity:.2}.hero-background-caption{top:18px;right:16px;left:16px;max-width:260px;padding:9px 12px}.hero-background-caption strong{font-size:11px}.hero-offer-strip-wide{left:16px;right:16px;bottom:45px;width:auto;padding:10px 4px}.hero-offer-strip-wide>div{gap:5px;padding:0 4px}.hero-offer-strip-wide svg{width:19px;height:19px}.hero-offer-strip-wide span{font-size:9px}.hero-showcase .hero-bottom{display:none}}
+@media(prefers-reduced-motion:reduce){.hero-showcase .hero-background-photo{animation:none;transition:none}}
+
+
+/* RK identity and cross-fading full-banner image carousel */
+.site-header .brand{display:flex;align-items:center;min-width:255px}
+.site-header .brand-logo{display:block;width:min(390px,31vw);height:auto;max-height:76px;object-fit:contain;object-position:left center}
+.hero-background-photos{position:absolute;inset:0;z-index:0;overflow:hidden}
+.hero-showcase .hero-background-photo{position:absolute;inset:0;background-size:cover;background-position:center 48%;opacity:0;transform:scale(1.035);transition:opacity 1.35s ease,transform 7s ease;animation:none}
+.hero-showcase .hero-background-photo.is-active{opacity:.25;transform:scale(1)}
+.hero-showcase .hero-background-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,28,43,.91) 0%,rgba(3,37,52,.79) 48%,rgba(3,36,48,.61) 100%),linear-gradient(0deg,rgba(2,28,42,.68),rgba(2,28,42,.12) 48%,rgba(2,28,42,.28))}
+.hero-showcase .hero-background-caption{z-index:5}
+.hero-showcase .hero-inner{z-index:4}
+.hero-showcase .hero-grid{z-index:2}
+.hero-showcase:before{z-index:2}
+.hero-showcase:after{z-index:3}
+@media(max-width:900px){.site-header .brand{min-width:0}.site-header .brand-logo{width:min(310px,42vw);max-height:62px}}
+@media(max-width:600px){.site-header .brand-logo{width:min(245px,57vw);max-height:54px}}
+@media(prefers-reduced-motion:reduce){.hero-showcase .hero-background-photo{transition:opacity .4s ease,transform .4s ease}}
