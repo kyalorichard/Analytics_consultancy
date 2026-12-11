@@ -695,3 +695,9 @@ body{color:var(--ink);background:#fff}
 .editorial-page{font-family:var(--sans)}
 .editorial-page h1,.editorial-page h2,.editorial-page h3{font-family:var(--display)}
 .editorial-hero h1{font-weight:650}
+
+
+/* Logo legibility refinement: larger wordmark and descriptor in header and footer */
+.site-header .brand-logo{width:min(460px,36vw);max-height:84px}
+.footer-brand .brand-logo{width:min(390px,32vw);max-height:78px}
+@media(max-width:720px){.site-header .brand-logo{width:min(270px,58vw);max-height:60px}.footer-brand .brand-logo{width:min(340px,82vw);max-height:68px}}
