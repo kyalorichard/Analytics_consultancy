@@ -47,3 +47,16 @@
 .privacy-container .privacy-intro{font-size:16px}
 .privacy-container .privacy-draft{margin-top:36px;padding:12px;background:#fff6df;color:#76551b;font-size:12px}
 @media(max-width:700px){.privacy-page{padding:24px 14px}.privacy-container{padding:24px 20px}}
+
+
+/* Google Translate language selector */
+.language-switcher{display:flex;align-items:center;gap:9px;margin-left:18px;white-space:nowrap}
+.language-label{font:9px var(--mono);letter-spacing:1px;color:#7b8998}
+#google_translate_element{min-width:112px;min-height:30px}
+.goog-te-gadget{font-family:var(--sans)!important;font-size:0!important;color:transparent!important}
+.goog-te-gadget .goog-te-combo{margin:0!important;padding:7px 28px 7px 9px!important;min-height:34px;max-width:150px;border:1px solid #dce4ec;border-radius:3px;background:#fff;color:#24364b;font:11px var(--sans)!important;cursor:pointer}
+.goog-te-gadget span,.goog-te-gadget img{display:none!important}
+.goog-te-banner-frame.skiptranslate{display:none!important}
+body{top:0!important}
+@media(max-width:900px){.language-switcher{margin-left:auto;margin-right:12px}}
+@media(max-width:700px){.language-switcher{margin-left:auto;margin-right:8px;gap:5px}.language-label{display:none}#google_translate_element{min-width:105px}.goog-te-gadget .goog-te-combo{max-width:130px}}
