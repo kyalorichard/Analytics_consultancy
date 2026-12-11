@@ -45,12 +45,12 @@ npm start
 The application uses Next.js standalone output. It can be deployed to a suitable Node.js host, a VPS or Vercel. Hosting will be selected after production requirements are reviewed.
 
 ## Launch checklist
-1. Replace `CONTACT_EMAIL_PLACEHOLDER` in `app/page.tsx` with a confirmed business email.
+1. Configure `CONTACT_TO_EMAIL` and `RESEND_FROM_EMAIL` in Vercel and verify the sending domain.
 2. Replace the generic LinkedIn URL with the correct profile URL.
 3. Add approved headshot, CV, publications and project screenshots.
 4. Confirm project descriptions; publish only verified metrics and approved materials.
 5. Complete the Supabase and Resend configuration above, test enquiry delivery, and review/publish the privacy notice.
-6. Configure the final domain, analytics, privacy notice and production environment.
+6. Configure the final domain, analytics and production environment.
 
 ## Branch strategy
 - `development`: active implementation and review.
