@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = {\n  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://analytics-consultancy.vercel.app"),
   title: {
     default: "Richard Kyalo | Independent Data Science Consultancy",
     template: "%s | Richard Kyalo"
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Richard Kyalo | Data Science, AI & Advanced Analytics",
     description: "Turning complex data into intelligent decisions through research-led analytics, AI and scalable digital solutions.",
-    type: "website",
+    type: "website",\n    siteName: "RK Analytics Consultancy",\n    url: "/",
     locale: "en"
   },
   twitter: {
