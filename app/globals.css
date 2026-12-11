@@ -104,3 +104,11 @@ body{top:0!important}
 .faq-item p{max-width:760px;margin:0;padding:0 42px 22px 2px;color:#68798b;font-size:13px;line-height:1.85}
 .faq-cta{display:flex;align-items:center;gap:22px;margin-top:28px;color:#68798b;font-size:12px}
 @media(max-width:700px){.faq-item summary{font-size:14px;padding:19px 40px 19px 2px}.faq-item p{font-size:12px}.faq-cta{align-items:flex-start;flex-direction:column;gap:10px}}
+
+
+/* Branded not-found page */
+.not-found{min-height:100vh;display:grid;place-items:center;padding:32px;background:radial-gradient(circle at 80% 20%,#1d466a 0,transparent 34%),#091729;color:#fff}
+.not-found-card{width:min(620px,100%);padding:clamp(28px,6vw,58px);border:1px solid #ffffff26;background:#0d2035e8;box-shadow:0 28px 80px #0005}
+.not-found-code{font:10px var(--mono);letter-spacing:1.8px;color:#80c5e8}
+.not-found h1{font:700 clamp(36px,6vw,58px)/1.1 var(--display);letter-spacing:-2px;margin:22px 0 15px}
+.not-found p{max-width:440px;color:#b6c8d9;font-size:14px;line-height:1.8;margin:0 0 28px}
