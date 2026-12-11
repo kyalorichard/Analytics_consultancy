@@ -15,6 +15,18 @@ A premium responsive consultancy website built with Next.js, React and TypeScrip
 ## Portfolio case studies
 The website includes six concise case-study summaries covering methane phenotype analytics, date-palm suitability modelling, Central Asian soil-erosion assessment, sheep and goat phenotypic analytics, early-warning text analytics, and predictive health analytics. Descriptions are intentionally method- and deliverable-focused; client-sensitive details and quantitative results should be published only after verification and approval.
 
+## Enquiry management setup
+
+The contact form posts to a server-side Next.js API route. Enquiries are stored in a private Supabase Postgres table and email notifications are sent through Resend. Server-side validation, a honeypot, same-origin checking, and a database-backed limit of five submissions per IP hash per 15 minutes are included. The raw IP address is not intentionally stored in the enquiry table.
+
+1. Create a Supabase project and run `supabase/migrations/202612110001_create_enquiries.sql` in its SQL Editor.
+2. Create a Resend account, verify the sending domain, and configure the sender address.
+3. Copy `.env.example` to `.env.local` and fill in every value. Use a long random `RATE_LIMIT_SALT`.
+4. Add the same environment variables to the Vercel project (Preview and Production as appropriate), then redeploy.
+5. Submit a test enquiry and confirm that it appears in the private `enquiries` table and that the notification reaches `CONTACT_TO_EMAIL`.
+
+The Supabase service-role key is server-only and must never be added to client-side code or committed as a real secret. No public enquiry-listing or admin endpoint is exposed; manage submissions through the authenticated Supabase dashboard until a separately authenticated admin interface is built. Complete and review `/privacy`, including retention, deletion and contact details, before public launch.
+
 ## Local development
 ```bash
 npm install
@@ -36,7 +48,7 @@ The application uses Next.js standalone output. It can be deployed to a suitable
 2. Replace the generic LinkedIn URL with the correct profile URL.
 3. Add approved headshot, CV, publications and project screenshots.
 4. Confirm project descriptions; publish only verified metrics and approved materials.
-5. Configure a secure contact API or form provider. The current form opens the visitor's email client and does not persist submissions.
+5. Complete the Supabase and Resend configuration above, test enquiry delivery, and review/publish the privacy notice.
 6. Configure the final domain, analytics, privacy notice and production environment.
 
 ## Branch strategy
