@@ -14,7 +14,7 @@
 @media(min-width:701px){.project-content{padding:23px 25px 25px}.case-study{gap:15px}}
 
 /* Accessibility and usability refinements */
-.skip-link{position:fixed;top:10px;left:10px;z-index:1000;padding:12px 16px;background:#fff;color:#091729;border:2px solid #3678d5;border-radius:3px;font-weight:700;transform:translateY(-160%);transition:transform .15s}
+.skip-link{position:fixed;top:10px;left:10px;z-index:1000;padding:12px 16px;background:#fff;color:#0b3045;border:2px solid #16803c;border-radius:3px;font-weight:700;transform:translateY(-160%);transition:transform .15s}
 .skip-link:focus{transform:translateY(0)}
 :where(a,button,input,select,textarea,[tabindex]):focus-visible{outline:3px solid #2b83d6;outline-offset:3px}
 .site-header .nav a:focus-visible,.footer a:focus-visible{border-radius:2px}
@@ -691,3 +691,7 @@ body{color:var(--ink);background:#fff}
 .engagement-process{background:#e9f3ef;border-radius:8px}
 .editorial-header{display:none}
 @media(max-width:760px){.footer-brand .brand-logo{width:min(290px,75vw);max-height:62px}.site-header .nav a[aria-current="page"]:after{display:none}}
+
+.editorial-page{font-family:var(--sans)}
+.editorial-page h1,.editorial-page h2,.editorial-page h3{font-family:var(--display)}
+.editorial-hero h1{font-weight:650}
