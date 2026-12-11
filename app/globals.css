@@ -60,3 +60,21 @@
 body{top:0!important}
 @media(max-width:900px){.language-switcher{margin-left:auto;margin-right:12px}}
 @media(max-width:700px){.language-switcher{margin-left:auto;margin-right:8px;gap:5px}.language-label{display:none}#google_translate_element{min-width:105px}.goog-te-gadget .goog-te-combo{max-width:130px}}
+
+
+
+/* Randomly rotating geospatial and data-intelligence hero scenes */
+.hero{isolation:isolate}
+.hero-image{position:absolute;inset:0;z-index:0;background-size:cover;background-position:center right;background-repeat:no-repeat;opacity:.9;pointer-events:none;animation:heroBackgroundFade 1.5s ease both}
+.hero-image-0{background-image:linear-gradient(90deg,rgba(5,18,34,.12),rgba(5,18,34,.02) 62%,rgba(5,18,34,.1)),url('/hero-background.svg')}
+.hero-image-1{background-image:linear-gradient(90deg,rgba(5,18,34,.12),rgba(5,18,34,.02) 62%,rgba(5,18,34,.1)),url('/hero-background-2.svg')}
+.hero-image-2{background-image:linear-gradient(90deg,rgba(5,18,34,.12),rgba(5,18,34,.02) 62%,rgba(5,18,34,.1)),url('/hero-background-3.svg')}
+.hero-image-3{background-image:linear-gradient(90deg,rgba(5,18,34,.12),rgba(5,18,34,.02) 62%,rgba(5,18,34,.1)),url('/hero-background-4.svg')}
+.hero-grid,.hero-glow{z-index:1}
+.hero-inner{z-index:2}
+@media(max-width:700px){.hero-image{background-position:62% center;opacity:.44}}
+@media(prefers-reduced-motion:reduce){.hero-image{transition:none}}
+
+@keyframes heroBackgroundFade{from{opacity:0}to{opacity:.9}}
+@media(max-width:700px){@keyframes heroBackgroundFade{from{opacity:0}to{opacity:.44}}}
+@media(prefers-reduced-motion:reduce){.hero-image{animation:none}}

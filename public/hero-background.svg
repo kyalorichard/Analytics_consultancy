@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1000" fill="none">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1800" y2="1000" gradientUnits="userSpaceOnUse"><stop stop-color="#061326"/><stop offset=".55" stop-color="#0a2038"/><stop offset="1" stop-color="#07182a"/></linearGradient>
+ <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(650 0 0 600 1450 320)" gradientUnits="userSpaceOnUse"><stop stop-color="#087db4" stop-opacity=".42"/><stop offset="1" stop-color="#087db4" stop-opacity="0"/></radialGradient>
+ <linearGradient id="earth" x1="1170" y1="20" x2="1720" y2="610" gradientUnits="userSpaceOnUse"><stop stop-color="#1a9dd0" stop-opacity=".42"/><stop offset="1" stop-color="#07527f" stop-opacity=".04"/></linearGradient>
+ <linearGradient id="terrain" x1="550" y1="580" x2="1550" y2="1000" gradientUnits="userSpaceOnUse"><stop stop-color="#0878aa" stop-opacity=".02"/><stop offset=".5" stop-color="#2f9f75" stop-opacity=".42"/><stop offset="1" stop-color="#d2b65d" stop-opacity=".22"/></linearGradient>
+ <pattern id="dots" width="11" height="11" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#35c9f4" fill-opacity=".7"/></pattern>
+ <pattern id="fine" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" stroke="#6ab8df" stroke-opacity=".12"/></pattern>
+ <clipPath id="globeClip"><circle cx="1460" cy="275" r="320"/></clipPath>
+</defs>
+<path fill="url(#bg)" d="M0 0h1800v1000H0z"/><path fill="url(#glow)" d="M0 0h1800v1000H0z"/>
+<g opacity=".65" stroke="#2a8cb8" stroke-width="1.5"><circle cx="1460" cy="275" r="320"/><ellipse cx="1460" cy="275" rx="145" ry="320"/><ellipse cx="1460" cy="275" rx="245" ry="320"/><ellipse cx="1460" cy="275" rx="320" ry="112"/><ellipse cx="1460" cy="275" rx="320" ry="220"/><path d="M1140 275h640M1460 -45v640"/></g>
+<g clip-path="url(#globeClip)"><path fill="url(#earth)" d="M1140 0h660v600h-660z"/><path fill="url(#dots)" d="M1120 0h680v620h-680z"/>
+<path d="m1288 87 56-33 61 17 27 35-26 31-52 9-22 38-45 8-34-32-31-8 16-38zm94 112 53-34 64 17 47 55-20 54-35 19-8 58-44 33-10 74-37 51-28-30-5-75-38-41-8-58-44-48 27-43z" fill="#061a2e" stroke="#35c9f4" stroke-width="2.5" stroke-opacity=".8"/>
+<path d="m1478 155 49-24 54 12 39 33-21 36-53 13-30-27-47 1zM1580 292l48-13 31 28-17 33-53-3z" fill="#061a2e" stroke="#35c9f4" stroke-width="2" stroke-opacity=".7"/>
+</g>
+<g stroke="#168fc3" stroke-opacity=".35" stroke-width="2"><path d="M900 320 1060 210l120 80 120-210 160 75 145-110 160 85"/><path d="M960 420 1100 350l90 35 170-180 130 20 170-110"/><path d="M1090 100 1190 170 1320 60 1440 130 1580 40 1720 110"/></g>
+<g fill="#45d7ff"><circle cx="900" cy="320" r="7"/><circle cx="1060" cy="210" r="6"/><circle cx="1180" cy="290" r="7"/><circle cx="1300" cy="80" r="8"/><circle cx="1460" cy="155" r="7"/><circle cx="1605" cy="45" r="7"/><circle cx="1730" cy="130" r="6"/><circle cx="1100" cy="350" r="5"/><circle cx="1360" cy="205" r="5"/></g>
+<path d="M0 730c220-110 400-70 590-140 180-66 260-25 420-95 170-74 300-25 450-125 130-87 225-40 340-105v735H0z" fill="url(#terrain)"/>
+<g stroke="#39b6dc" stroke-opacity=".3" stroke-width="1.5"><path d="M0 760c250-120 380-62 590-135s330-20 500-94 290-23 430-111 200-46 280-90"/><path d="M0 810c250-120 380-62 590-135s330-20 500-94 290-23 430-111 200-46 280-90"/><path d="M0 860c250-120 380-62 590-135s330-20 500-94 290-23 430-111 200-46 280-90"/><path d="M0 910c250-120 380-62 590-135s330-20 500-94 290-23 430-111 200-46 280-90"/><path d="M120 1000 360 620M300 1000 520 600M500 1000 690 570M700 1000 870 540M900 1000 1070 520M1100 1000 1260 500M1300 1000 1460 460M1500 1000 1650 420M1700 1000 1800 450"/></g>
+<path d="M0 690c210-40 300 20 470-24 190-49 250-106 420-76 160 29 230-18 365-84 155-76 235-40 370-111" stroke="#25b8e9" stroke-width="5" stroke-opacity=".5"/>
+<g stroke="#9ddcf2" stroke-opacity=".12"><path d="M0 0h1800M0 100h1800M0 200h1800M0 300h1800M0 400h1800M0 500h1800M0 600h1800M0 700h1800M0 800h1800M0 900h1800"/><path d="M100 0v1000M300 0v1000M500 0v1000M700 0v1000M900 0v1000M1100 0v1000M1300 0v1000M1500 0v1000M1700 0v1000"/></g>
+<path fill="url(#bg)" opacity=".34" d="M0 0h850v1000H0z"/>
+</svg>
