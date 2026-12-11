@@ -4,7 +4,7 @@ export const runtime="nodejs";
 const EMAIL_PATTERN=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const SERVICES=new Set(["AI & Machine Learning","Advanced Statistical Analytics","Geospatial & Earth Observation","Data Engineering","Dashboards & Business Intelligence","NLP & LLM Applications","MLOps & Model Lifecycle Engineering","Research collaboration","Other"]);
 function clean(value:unknown,max:number){return typeof value==="string"?value.trim().slice(0,max):"";}
-function escapeHtml(value:string){return value.replace(/[&<>"\']/g,char=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","\'":"&#39;"}[char] as string));}
+function escapeHtml(value:string){const entities:Record<string,string>={"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"};return value.replace(/[&<>"']/g,char=>entities[char]||char);}
 function sameOrigin(request:NextRequest){const origin=request.headers.get("origin");if(!origin)return true;try{const parsed=new URL(origin);const host=request.headers.get("x-forwarded-host")||request.headers.get("host");return Boolean(host)&&parsed.host.toLowerCase()===host!.toLowerCase();}catch{return false;}}
 export async function POST(request:NextRequest){
 const length=Number(request.headers.get("content-length")||"0");if(length>12000)return NextResponse.json({error:"The submitted form is too large."},{status:413});
