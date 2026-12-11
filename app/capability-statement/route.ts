@@ -21,20 +21,20 @@ function heading(y: number, title: string) {
 }
 function pageOne() {
   let s = "0.03 0.17 0.24 rg 0 0 595 842 re f\n";
-  s += "0.64 0.93 0.22 rg 54 765 48 4 re f\n";
-  s += text(54, 735, "RK ANALYTICS CONSULTANCY", 10, true, "0.64 0.93 0.22");
+  s += "0.09 0.50 0.24 rg 54 765 48 4 re f\n";
+  s += text(54, 735, "RK ANALYTICS CONSULTANCY", 10, true, "0.09 0.50 0.24");
   s += text(54, 665, "Turning complex data", 30, true, "1 1 1");
   s += text(54, 626, "into intelligent decisions.", 30, true, "1 1 1");
-  s += text(54, 580, "CAPABILITY STATEMENT", 11, true, "0.64 0.93 0.22");
+  s += text(54, 580, "CAPABILITY STATEMENT", 11, true, "0.09 0.50 0.24");
   let y = 545;
   let r = wrapped(54, y, "Research-led analytics, artificial intelligence and geospatial intelligence for complex organisational and development challenges.", 78, 12, 19); s += r.stream; y = r.y - 18;
   s += "0.08 0.29 0.35 rg 54 380 487 96 re f\n";
-  s += text(72, 448, "CORE CAPABILITIES", 9, true, "0.64 0.93 0.22");
+  s += text(72, 448, "CORE CAPABILITIES", 9, true, "0.09 0.50 0.24");
   s += text(72, 419, "STATISTICAL ANALYTICS   |   DATA SCIENCE & AI", 11, true, "1 1 1");
   s += text(72, 395, "GEOSPATIAL INTELLIGENCE   |   DIGITAL SOLUTIONS", 11, true, "1 1 1");
-  s += text(54, 340, "WHO WE ARE", 12, true, "0.64 0.93 0.22");
+  s += text(54, 340, "WHO WE ARE", 12, true, "0.09 0.50 0.24");
   r = wrapped(54, 315, "RK Analytics Consultancy is an independent, research-led data science consultancy led by Richard Kyalo. It brings together advanced statistical methods, machine learning, geospatial analysis and digital delivery to help organisations make better use of data, strengthen research and develop practical decision-support solutions.", 91, 9, 15); s += r.stream;
-  s += text(54, 195, "OUR VALUE", 12, true, "0.64 0.93 0.22");
+  s += text(54, 195, "OUR VALUE", 12, true, "0.09 0.50 0.24");
   s += text(54, 169, "Scientific rigour", 10, true, "1 1 1");
   s += text(54, 151, "Transparent methods, validation and reproducible analysis.", 9, false, "0.88 0.93 0.94");
   s += text(310, 169, "Practical delivery", 10, true, "1 1 1");
@@ -63,7 +63,7 @@ function pageTwo() {
   let x=54;
   for(const [h,b] of steps){
     s += "0.03 0.17 0.24 rg "+x+" 91 116 102 re f\n";
-    s += text(x+9,170,h,8,true,"0.64 0.93 0.22");
+    s += text(x+9,170,h,8,true,"0.09 0.50 0.24");
     const r=wrapped(x+9,148,b,18,7,11);s+=r.stream;
     x+=123;
   }
@@ -101,7 +101,7 @@ function pageThree() {
   s += text(68,319,"Consultancy assignments  |  Technical advisory  |  Research collaboration",9,true);
   s += text(68,300,"Training and capacity development",9,true);
   s += "0.03 0.17 0.24 rg 54 105 487 145 re f\n";
-  s += text(72,222,"START A CONVERSATION",11,true,"0.64 0.93 0.22");
+  s += text(72,222,"START A CONVERSATION",11,true,"0.09 0.50 0.24");
   s += text(72,195,"Email: kyalorichard11@gmail.com",10,true,"1 1 1");
   s += text(72,173,"WhatsApp: +254 710 359 903",10,false,"1 1 1");
   s += text(72,151,"GitHub: github.com/kyalorichard",10,false,"1 1 1");
