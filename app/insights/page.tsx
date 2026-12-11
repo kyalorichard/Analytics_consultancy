@@ -1,6 +1,6 @@
 import type {Metadata} from "next";
 import Link from "next/link";
-export const metadata:Metadata={title:"Research & Insights | RK Analytics Consultancy",description:"Research themes and analytical perspectives in statistical methods, geospatial modelling, applied machine learning and text analytics."};
+export const metadata:Metadata={title:"Research & Insights | RK Analytics Consultancy",description:"Research themes and analytical perspectives in statistical methods, geospatial modelling, applied machine learning and text analytics.",alternates:{canonical:"/insights"}};
 const themes=[
 {n:"01",label:"STATISTICAL METHODS & RESEARCH ANALYTICS",title:"From repeated observations to defensible evidence",text:"Longitudinal data, mixed-effects models, experimental design, statistical inference, phenotype discovery and validation strategies.",topics:["Repeated-measures analysis","Mixed-effects modelling","Experimental design","Model validation"]},
 {n:"02",label:"AGRICULTURE, LIVESTOCK & CLIMATE",title:"Analytics for resilient production systems",text:"Applied data science across agricultural systems, livestock research, methane phenotypes, climate resilience and development outcomes.",topics:["Livestock analytics","Methane phenotypes","Climate resilience","Agricultural systems"]},
