@@ -1,5 +1,5 @@
 "use client";
-import {useEffect,useState} from "react";
+import {useState} from "react";
 import GoogleTranslate from "../components/GoogleTranslate";
 import {ArrowUpRight,Pause,Play,BrainCircuit,ChartNoAxesCombined,Globe2,Layers3,Menu,X,Database,FlaskConical,Code2,Mail,Github,ChevronRight,Sparkles,Workflow,MapPinned,MessageCircle} from "lucide-react";
 const services=[
@@ -24,7 +24,6 @@ const capabilities=["Python & R","Machine Learning","Statistical Modelling","Geo
 export default function Home(){
 const [menuOpen,setMenuOpen]=useState(false);
 const [projectFilter,setProjectFilter]=useState("all");
-useEffect(()=>{const media=window.matchMedia("(prefers-reduced-motion: reduce)");const update=()=>setHeroRotationPaused(media.matches);update();media.addEventListener("change",update);return()=>media.removeEventListener("change",update);},[]);
 const [form,setForm]=useState({name:"",email:"",organisation:"",service:"AI & Machine Learning",message:""});
 
 const nav=[["Services","#services"],["Portfolio","#work"],["Research","#research"],["Approach","#approach"],["About","#about"],["FAQ","#faq"],["Contact","#contact"]];
