@@ -482,3 +482,20 @@ body{color:var(--ink);background:#fff}
 @media(max-width:1000px){.hero-showcase .hero-inner{display:block;padding-top:95px;padding-bottom:160px}.hero-showcase .hero-copy{max-width:760px}.hero-background-caption{right:4%;top:24px}.hero-offer-strip-wide{right:4%;width:58%;bottom:42px}}
 @media(max-width:720px){.hero-showcase .hero-inner{min-height:auto;padding-top:112px;padding-bottom:185px}.hero-showcase .hero-copy{max-width:100%}.hero-showcase h1{font-size:clamp(36px,9vw,47px)}.hero-showcase .hero-background-photo{background-position:58% center;opacity:.2}.hero-background-caption{top:18px;right:16px;left:16px;max-width:260px;padding:9px 12px}.hero-background-caption strong{font-size:11px}.hero-offer-strip-wide{left:16px;right:16px;bottom:45px;width:auto;padding:10px 4px}.hero-offer-strip-wide>div{gap:5px;padding:0 4px}.hero-offer-strip-wide svg{width:19px;height:19px}.hero-offer-strip-wide span{font-size:9px}.hero-showcase .hero-bottom{display:none}}
 @media(prefers-reduced-motion:reduce){.hero-showcase .hero-background-photo{animation:none;transition:none}}
+
+
+/* RK identity and cross-fading full-banner image carousel */
+.site-header .brand{display:flex;align-items:center;min-width:255px}
+.site-header .brand-logo{display:block;width:min(390px,31vw);height:auto;max-height:76px;object-fit:contain;object-position:left center}
+.hero-background-photos{position:absolute;inset:0;z-index:0;overflow:hidden}
+.hero-showcase .hero-background-photo{position:absolute;inset:0;background-size:cover;background-position:center 48%;opacity:0;transform:scale(1.035);transition:opacity 1.35s ease,transform 7s ease;animation:none}
+.hero-showcase .hero-background-photo.is-active{opacity:.25;transform:scale(1)}
+.hero-showcase .hero-background-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,28,43,.91) 0%,rgba(3,37,52,.79) 48%,rgba(3,36,48,.61) 100%),linear-gradient(0deg,rgba(2,28,42,.68),rgba(2,28,42,.12) 48%,rgba(2,28,42,.28))}
+.hero-showcase .hero-background-caption{z-index:5}
+.hero-showcase .hero-inner{z-index:4}
+.hero-showcase .hero-grid{z-index:2}
+.hero-showcase:before{z-index:2}
+.hero-showcase:after{z-index:3}
+@media(max-width:900px){.site-header .brand{min-width:0}.site-header .brand-logo{width:min(310px,42vw);max-height:62px}}
+@media(max-width:600px){.site-header .brand-logo{width:min(245px,57vw);max-height:54px}}
+@media(prefers-reduced-motion:reduce){.hero-showcase .hero-background-photo{transition:opacity .4s ease,transform .4s ease}}
