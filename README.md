@@ -13,14 +13,14 @@ A premium responsive consultancy website built with Next.js, React and TypeScrip
 - NLP, LLMs and intelligent applications
 - MLOps and model lifecycle engineering
 
-## Portfolio case studies
+## Target audiences\nThe consultancy is positioned to serve research institutions and universities, development organisations and public-sector programmes, and private-sector businesses. Engagements are scoped to the organisation’s context and intended outcomes.\n\n## Portfolio case studies
 The website includes six concise case-study summaries covering methane phenotype analytics, date-palm suitability modelling, Central Asian soil-erosion assessment, the EU SEE Early Warning Mechanism Dashboard, early-warning text analytics, and predictive health analytics. Descriptions are intentionally method- and deliverable-focused; client-sensitive details and quantitative results should be published only after verification and approval.
 
 ## Website pages
 - `/` — consultancy homepage and service overview.
 - `/case-studies` — expanded project case studies.
 - `/insights` — research themes and analytical perspectives.
-- `/engagements` — consultancy engagement models.
+- `/engagements` — consultancy engagement models.\n- `/capability-statement` — downloadable consultancy capability statement.
 - `/privacy` — privacy notice (requires owner review before production).
 
 Set `NEXT_PUBLIC_SITE_URL` to the final canonical website origin in Vercel and local environments. It is used for canonical metadata and the sitemap. The current fallback is the Vercel project domain; replace it when a verified custom domain is connected.
