@@ -45,7 +45,7 @@ export const metadata: Metadata = {
 };
 
 
-export const viewport = { themeColor: "#082b3d" };
+export const viewport = { themeColor: "#0b3045" };
 
 export default function RootLayout({children}:{children:React.ReactNode}) {
   return <html lang="en"><body>{children}<script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({"@context":"https://schema.org","@type":"ProfessionalService","name":"RK Analytics Consultancy","description":"Research-led consultancy in statistical analytics, data science, artificial intelligence, geospatial intelligence, data engineering and digital decision-support solutions.","founder":{"@type":"Person","name":"Richard Kyalo"},"areaServed":"International","serviceType":["Analytics and research consultancy","AI and predictive intelligence","Geospatial and environmental intelligence","Data engineering and digital solutions"]})}} /></body></html>;
