@@ -14,7 +14,7 @@ if(clean(payload.website,200))return NextResponse.json({ok:true,notificationSent
 if(payload.consent!==true)return NextResponse.json({error:"Please agree to the privacy notice before submitting."},{status:400});
 const name=clean(payload.name,120);const email=clean(payload.email,254).toLowerCase();const organisation=clean(payload.organisation,160);const service=clean(payload.service,100);const message=clean(payload.message,5000);
 if(name.length<2||!EMAIL_PATTERN.test(email)||!SERVICES.has(service)||message.length<10)return NextResponse.json({error:"Check your name, email, service and message. The message must contain at least 10 characters."},{status:400});
-const supabaseUrl=process.env.SUPABASE_URL;const serviceKey=process.env.SUPABASE_SERVICE_ROLE_KEY;const resendKey=process.env.RESEND_API_KEY;const from=process.env.RESEND_FROM_EMAIL;const to=process.env.CONTACT_TO_EMAIL;const salt=process.env.RATE_LIMIT_SALT;
+const supabaseUrl=process.env.SUPABASE_URL;const serviceKey=process.env.SUPABASE_SERVICE_ROLE_KEY;const resendKey=process.env.RESEND_API_KEY;const from=process.env.RESEND_FROM_EMAIL;const to=process.env.CONTACT_TO_EMAIL||"kyalorichard11@gmail.com";const salt=process.env.RATE_LIMIT_SALT;
 if(!supabaseUrl||!serviceKey||!resendKey||!from||!to||!salt){console.error("Enquiry service configuration is incomplete.");return NextResponse.json({error:"The enquiry service is not configured yet. Please try again later."},{status:503});}
 const forwarded=request.headers.get("x-forwarded-for")?.split(",")[0]?.trim()||"unknown";const ipHash=createHash("sha256").update(salt+":"+forwarded).digest("hex");
 let enquiryId:string;
