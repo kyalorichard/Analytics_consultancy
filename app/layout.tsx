@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     "Research Analytics",
     "MLOps"
   ],
-  applicationName: "Richard Kyalo – Independent Consultancy",
+  applicationName: "RK Analytics Consultancy",\n  category: "professional services",
   creator: "Richard Kyalo",
   openGraph: {
     title: "Richard Kyalo | Data Science, AI & Advanced Analytics",
@@ -32,13 +32,13 @@ export const metadata: Metadata = {
     title: "Richard Kyalo | Data Science & AI Consultancy",
     description: "Research-led data science, advanced analytics and geospatial intelligence."
   },
-  robots: {
+  alternates: { canonical: "/" },\n  robots: {
     index: true,
     follow: true,
     googleBot: {index: true, follow: true, "max-image-preview": "large"}
   }
 };
 
-export default function RootLayout({children}:{children:React.ReactNode}) {
-  return <html lang="en"><body>{children}</body></html>;
+\nexport const viewport = { themeColor: "#082b3d" };\n\nexport default function RootLayout({children}:{children:React.ReactNode}) {
+  return <html lang="en"><body>{children}<script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({"@context":"https://schema.org","@type":"ProfessionalService","name":"RK Analytics Consultancy","description":"Research-led consultancy in statistical analytics, data science, artificial intelligence, geospatial intelligence, data engineering and digital decision-support solutions.","founder":{"@type":"Person","name":"Richard Kyalo"},"areaServed":"International","serviceType":["Analytics and research consultancy","AI and predictive intelligence","Geospatial and environmental intelligence","Data engineering and digital solutions"]})}} /></body></html>;
 }
