@@ -136,3 +136,12 @@ body{top:0!important}
   .research-card p{min-height:74px}
   .research-tags{margin-top:auto;padding-top:22px}
 }
+
+/* Portfolio theme filters */
+.project-filters{display:flex;flex-wrap:wrap;gap:9px;margin:-18px 0 28px}
+.project-filters button{padding:9px 13px;border:1px solid #dce5ed;border-radius:3px;background:#fff;color:#5e7083;font:10px var(--mono);cursor:pointer;transition:background .18s ease,border-color .18s ease,color .18s ease}
+.project-filters button:hover{border-color:#8eafcf;color:#286bb5}
+.project-filters button.active{border-color:#173b5c;background:#173b5c;color:#fff}
+.project-filters button:focus-visible{outline:3px solid #2b83d6;outline-offset:3px}
+@media(max-width:700px){.project-filters{gap:7px;margin:-8px 0 22px}.project-filters button{padding:9px 10px;font-size:9px}}
+@media(prefers-reduced-motion:reduce){.project-filters button{transition:none}}
