@@ -289,3 +289,85 @@ body{top:0!important}
  .hero-bottom span:nth-child(2){display:none}
 }
 @media(prefers-reduced-motion:reduce){.hero-image{animation:none}}
+
+
+/* Site-wide design system alignment with the new navy, teal and warm-neutral identity */
+:root{
+ --navy:#0b2031;
+ --blue:#168b8b;
+ --ink:#142b3d;
+ --line:#dce7e6;
+ --paper:#f3f7f7;
+ --accent:#168b8b;
+ --accent-soft:#e7f3f1;
+ --muted:#647887;
+}
+html{scroll-padding-top:92px}
+body{color:var(--ink);background:#fff}
+.brand-mark{color:#0b2031}
+.brand-mark span,.about-monogram span{color:#168b8b}
+.brand-name small{color:#718994}
+.nav{color:#526a77}
+.nav a:hover,.text-link,.about-links a{color:#147f82}
+.nav .nav-cta{background:#123047}
+.nav .nav-cta:hover{background:#1b4a5d}
+.button-primary{background:#168b8b}
+.button-primary:hover{background:#117678}
+.intro{background:#fff}
+.intro h2 span,.section-head h2 span,.approach h2 span,.about h2 span{color:#4e8d8a}
+.section-kicker{color:#4d7e80}
+.services{background:linear-gradient(180deg,#f2f7f6 0%,#edf4f3 100%)}
+.service-card{border-color:#dce8e6;background:#fff}
+.service-card:hover{border-color:#a9cfca;background:#fff;box-shadow:0 16px 34px #123c3b12}
+.service-top{color:#168b8b}
+.service-top span{color:#82989a}
+.service-card h3,.project-content h3,.research-card h3,.step h3{color:#142f40}
+.service-card p,.project-content p,.research-card p,.step p{color:#647887}
+.tag-row span,.capability-cloud span,.research-tags span{background:#edf5f3;border-color:#dcebe7;color:#426e6b}
+.work{background:#fbfcfb}
+.project-card{border-color:#dce7e5;box-shadow:0 8px 28px #102f3510}
+.project-card:hover{border-color:#b8d4ce;box-shadow:0 18px 42px #102f3518}
+.project-visual{background-color:#12364a}
+.project-category{color:#d0e8e2}
+.project-stack{color:#247e7c;border-color:#e5eeeb}
+.project-filters button{border-color:#d8e6e2;color:#536d70;background:#fff}
+.project-filters button:hover{border-color:#83b9b1;color:#147f82}
+.project-filters button.active{background:#123c4b;border-color:#123c4b;color:#fff}
+.research{background:linear-gradient(180deg,#fff 0%,#f4f8f7 100%)}
+.research-card{border-color:#dce8e5;background:linear-gradient(145deg,#fff,#f7faf9)}
+.research-card:hover{border-color:#b4d3cd;box-shadow:0 18px 40px #123c3b12}
+.research-index{color:#648a87}
+.research-icon{background:#e8f3f0;border-color:#d2e6df;color:#197e7c}
+.research-tags span{color:#426e6b}
+.approach{background:linear-gradient(135deg,#eef5f3,#f7f9f8)}
+.capability-cloud span{background:#fff;border-color:#dce9e5;color:#486b6a}
+.steps{border-color:#d5e3df}
+.step{border-color:#d5e3df}
+.step>span,.step>svg{color:#258b85}
+.about{background:#fff}
+.about-monogram{background:linear-gradient(145deg,#0b2031,#17485a)}
+.about-monogram:before,.about-monogram:after{border-color:#80c8ba33}
+.about-links a:hover{color:#0d6668}
+.contact{background:linear-gradient(115deg,#0b2031,#10394a)}
+.contact h2 em{color:#70d0c2}
+.contact-email{color:#7dd4c7}
+.contact-form{border:1px solid #dce9e5}
+.contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{border-color:#168b8b;box-shadow:0 0 0 3px #168b8b1a}
+.consent-label a{color:#147f82}
+.form-note{color:#247b5a}
+.form-submit{background:#168b8b}
+.footer{background:#081a28}
+.footer-social a:hover{color:#70d0c2}
+.faq{background:#f2f7f6}
+.faq-list,.faq-item{border-color:#d8e5e1}
+.faq-item summary{color:#173448}
+.faq-item summary:after{color:#168b8b}
+.faq-item p{color:#647887}
+.faq-cta{color:#647887}
+.privacy-back,.consent-label a{color:#147f82}
+:where(a,button,input,select,textarea,[tabindex]):focus-visible{outline-color:#168b8b}
+@media(max-width:700px){
+ .nav{background:#fff}
+ .nav .nav-cta{background:#123047}
+ .project-filters button.active{background:#123c4b}
+}
