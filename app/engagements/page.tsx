@@ -30,7 +30,7 @@ export default function Engagements(){
         <h1>Good work starts with<br/><em>the right collaboration.</em></h1>
         <p>Bring a research question, an analytical challenge or a capability gap. We will shape a practical engagement around your context, data and intended outcomes.</p>
         <div className="opportunity-hero-actions">
-          <Link href="/#contact" className="opportunity-primary-link">Start a conversation <span aria-hidden="true">↗</span></Link>
+          <Link href="/?engagement=Consultancy%20assignments#contact" className="opportunity-primary-link">Start a conversation <span aria-hidden="true">↗</span></Link>
           <a href="#engagement-options" className="opportunity-secondary-link">Explore ways to work together <span aria-hidden="true">↓</span></a>
         </div>
         <div className="opportunity-proofline">
@@ -55,7 +55,7 @@ export default function Engagements(){
           <p>{m.detail}</p>
           <div className="opportunity-includes-heading">WHAT THIS CAN INCLUDE</div>
           <ul>{m.includes.map(x=><li key={x}><span aria-hidden="true">✓</span>{x}</li>)}</ul>
-          <Link href="/#contact" className="opportunity-card-link">Discuss this opportunity <span aria-hidden="true">↗</span></Link>
+          <Link href={`/?engagement=${encodeURIComponent(m.title)}#contact`} className="opportunity-card-link">Discuss this opportunity <span aria-hidden="true">↗</span></Link>
         </article>)}
       </div>
 
@@ -70,7 +70,7 @@ export default function Engagements(){
       <span className="opportunity-overline">LET'S EXPLORE THE POSSIBILITIES</span>
       <h2>Have a challenge worth solving?</h2>
       <p>Share a short outline of what you are working on. We can discuss the most useful way to proceed.</p>
-      <Link href="/#contact">Discuss a potential engagement <span aria-hidden="true">↗</span></Link>
+      <Link href="/?engagement=Consultancy%20assignments#contact">Discuss a potential engagement <span aria-hidden="true">↗</span></Link>
     </section>
     <SiteFooter/>
   </main>;
