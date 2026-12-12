@@ -1,5 +1,6 @@
 import Link from "next/link";
 import {Github,Mail} from "lucide-react";
+import VisitorCounter from "./VisitorCounter";
 
 export default function SiteFooter(){
   return <footer className="footer">
@@ -11,6 +12,6 @@ export default function SiteFooter(){
       </nav>
       <div className="footer-social"><a href="https://github.com/kyalorichard" aria-label="GitHub" target="_blank" rel="noreferrer"><Github/></a><Link href="/#contact" aria-label="Go to enquiry form"><Mail/></Link></div>
     </div>
-    <div className="container footer-bottom"><span>© {new Date().getFullYear()} Richard Kyalo. All rights reserved.</span><span>Independent Data Science Consultancy</span><Link href="/">Back to home ↑</Link></div>
+    <div className="container footer-bottom"><span>© {new Date().getFullYear()} Richard Kyalo. All rights reserved.</span><VisitorCounter/><span>Independent Data Science Consultancy</span><Link href="/">Back to home ↑</Link></div>
   </footer>;
 }
