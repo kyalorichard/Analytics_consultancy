@@ -13,7 +13,7 @@ const navigation=[
   {label:"Services",href:"/#services",kind:"anchor"},
   {label:"Portfolio",href:"/#work",kind:"anchor"},
   {label:"Insights",href:"/insights",kind:"route"},
-  {label:"About",href:"/#about",kind:"anchor"},
+  {label:"About the Consultant",href:"/#about",kind:"anchor"},
   {label:"Engagements",href:"/engagements",kind:"route"}
 ] as const;
 
