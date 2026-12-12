@@ -984,3 +984,20 @@ a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #8fd
  .solution-card,.audience-grid article,.service-card,.project-card,.research-card,.engagement-grid article{transition:none}
  .solution-card:hover,.audience-grid article:hover,.service-card:hover,.project-card:hover,.research-card:hover,.engagement-grid article:hover{transform:none}
 }
+
+
+/* Consolidated About the Consultant section */
+.about-grid{align-items:start}
+.about-main{min-width:0}
+.about-main h2{margin:14px 0 18px}
+.about-detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:28px 0 22px}
+.about-detail{padding:20px;border:1px solid #dce7e6;border-radius:10px;background:#f8fbfa}
+.about-detail h3,.about-expertise h3{font-size:14px;color:#102f43;margin:0 0 15px}
+.about-detail ul{list-style:none;padding:0;margin:0}
+.about-detail li{display:flex;flex-direction:column;gap:5px;padding:12px 0;border-top:1px solid #e1eae7}
+.about-detail li:first-child{border-top:0;padding-top:0}
+.about-detail li strong{font-size:12px;line-height:1.45;color:#173b4d}
+.about-detail li span{font-size:11px;line-height:1.6;color:#637782}
+.about-expertise{margin:22px 0}
+.about-expertise .capability-cloud{margin-top:12px}
+@media(max-width:720px){.about-detail-grid{grid-template-columns:1fr}.about-grid{gap:32px}}
