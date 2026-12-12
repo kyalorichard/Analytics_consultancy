@@ -13,22 +13,19 @@ export default function VisitorCounter(){
   useEffect(()=>{
     if(!pathname||lastPath.current===pathname)return;
     lastPath.current=pathname;
-    const controller=new AbortController();
     fetch("/api/visitor-count",{
       method:"POST",
       headers:{"Content-Type":"application/json"},
       body:"{}",
       cache:"no-store",
-      signal:controller.signal
     }).then(async response=>{
       if(!response.ok)throw new Error("Visitor count unavailable");
       const data=await response.json();
       if(typeof data.total==="number"&&Number.isFinite(data.total))setTotal(data.total);
       else throw new Error("Invalid visitor count");
     }).catch(error=>{
-      if(error.name!=="AbortError")setAvailable(false);
+      setAvailable(false);
     });
-    return ()=>controller.abort();
   },[pathname]);
 
   if(!available||total===null)return null;
