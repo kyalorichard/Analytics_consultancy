@@ -1,0 +1,10 @@
+SUPABASE_URL=https://kgwqyzamsrsngbmjnoaj.supabase.co
+
+# Keep this server-side key private
+SUPABASE_SERVICE_ROLE_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imtnd3F5emFtc3JzbmdibWpub2FqIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc5NzAzNjI4OCwiZXhwIjoyMTEyNjEyMjg4fQ._3ui-KeDp0PJdaktOCdbLi_Aw-RfKUaU6i-NuOme-Us
+
+RESEND_API_KEY=
+RESEND_FROM_EMAIL=
+CONTACT_TO_EMAIL=kyalorichard11@gmail.com
+RATE_LIMIT_SALT=6f0rHdIlYBQ92yqvxVPxx1WS7n1t63ncp8fJ1dVqAAU=
+NEXT_PUBLIC_SITE_URL=http://localhost:3000
