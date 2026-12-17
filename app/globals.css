@@ -1168,3 +1168,56 @@ a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #8fd
   /* Match the footer lockup width so the full descriptor remains readable. */
   .site-header .brand-logo{width:min(340px,82vw);max-height:68px}
 }
+
+
+/* Expanded technical capabilities and applied domain expertise */
+.domain-expertise{
+  display:grid;
+  grid-template-columns:minmax(230px,.85fr) minmax(0,1.4fr);
+  gap:34px;
+  align-items:center;
+  margin-top:34px;
+  padding:30px 32px;
+  border:1px solid var(--line);
+  background:#fff;
+}
+.domain-expertise-heading>span{
+  display:block;
+  margin-bottom:12px;
+  color:#16803c;
+  font:10px var(--mono);
+  letter-spacing:1.1px;
+}
+.domain-expertise-heading h3{
+  margin:0 0 9px;
+  color:var(--navy);
+  font:700 19px/1.35 var(--display);
+}
+.domain-expertise-heading p{
+  margin:0;
+  color:#718092;
+  font-size:12px;
+  line-height:1.8;
+}
+.domain-tags{
+  display:flex;
+  flex-wrap:wrap;
+  gap:9px;
+}
+.domain-tags span{
+  padding:9px 12px;
+  border:1px solid #dce9e2;
+  border-radius:30px;
+  background:#f6faf7;
+  color:#486b58;
+  font-size:11px;
+  line-height:1.35;
+}
+@media(max-width:850px){
+  .domain-expertise{grid-template-columns:1fr;gap:20px;padding:25px}
+}
+@media(max-width:600px){
+  .domain-expertise{padding:20px;margin-top:24px}
+  .domain-tags{gap:7px}
+  .domain-tags span{font-size:10px;padding:8px 10px}
+}
