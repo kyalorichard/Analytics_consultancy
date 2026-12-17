@@ -1591,3 +1591,25 @@ a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #8fd
 .hero-reworked>.hero-grid{z-index:1}
 .hero-reworked .hero-inner{z-index:2}
 @media(prefers-reduced-motion:reduce){.hero-reworked .hero-photo{animation:none;opacity:0}.hero-reworked .hero-photo-agriculture{opacity:1}}
+
+/* Responsive primary navigation: tablet and mobile */
+@media(max-width:900px){
+  .site-header{height:78px;padding:0 22px;gap:12px;position:sticky;top:0;z-index:100}
+  .site-header .brand{flex:1 1 auto;min-width:0;margin:0}
+  .site-header .brand-logo{width:min(310px,58vw);max-height:62px}
+  .site-header .nav{display:none;position:absolute;top:100%;left:0;right:0;z-index:101;max-height:calc(100dvh - 78px);overflow-y:auto;overscroll-behavior:contain;padding:14px 22px 22px;background:#fff;border-top:1px solid #edf1f3;border-bottom:1px solid #dce7e2;box-shadow:0 18px 35px rgba(8,35,52,.16);align-items:stretch;flex-direction:column;gap:2px;white-space:normal}
+  .site-header .nav.nav-open{display:flex}
+  .site-header .nav>a{display:flex;align-items:center;justify-content:flex-start;min-height:48px;padding:11px 4px;font-size:14px;line-height:1.35;border-bottom:1px solid #eef2f1}
+  .site-header .nav>a[aria-current="page"]:after{display:none}
+  .site-header .nav .nav-cta{justify-content:center;margin-top:12px;min-height:48px;padding:13px 16px;border:0;border-radius:5px;font-size:13px}
+  .site-header .menu-toggle{display:inline-flex;flex:0 0 46px;width:46px;height:46px;min-width:46px;min-height:46px;align-items:center;justify-content:center;border:1px solid #dce7e2;border-radius:5px;background:#fff;color:#0b3045;cursor:pointer;z-index:102}
+  .site-header .menu-toggle svg{width:23px;height:23px}
+  .site-header .menu-toggle:focus-visible,.site-header .nav a:focus-visible{outline:3px solid #16803c;outline-offset:3px}
+}
+@media(max-width:480px){
+  .site-header{height:72px;padding:0 14px;gap:8px}
+  .site-header .brand-logo{width:min(245px,58vw);max-height:55px}
+  .site-header .nav{max-height:calc(100dvh - 72px);padding:12px 18px 20px}
+  .site-header .menu-toggle{width:44px;height:44px;min-width:44px;min-height:44px;flex-basis:44px}
+}
+@media(prefers-reduced-motion:reduce){.site-header .nav,.site-header .menu-toggle{transition:none!important}}
