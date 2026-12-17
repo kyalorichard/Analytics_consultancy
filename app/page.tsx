@@ -55,7 +55,7 @@ setForm({name:"",email:"",organisation:"",service:"AI & Machine Learning",messag
 return <main id="top" tabIndex={-1}>
 <a className="skip-link" href="#top">Skip to main content</a>
 <SiteHeader/>
-<section className="hero hero-showcase hero-reworked"><div className="hero-grid" aria-hidden="true"/><div className="hero-grid" aria-hidden="true"/>
+<section className="hero hero-showcase hero-reworked"><div className="hero-photo-rotator" aria-hidden="true"><div className="hero-photo hero-photo-agriculture"/><div className="hero-photo hero-photo-livestock"/><div className="hero-photo hero-photo-geospatial"/><div className="hero-photo hero-photo-data"/><div className="hero-photo hero-photo-climate"/></div><div className="hero-grid" aria-hidden="true"/><div className="hero-grid" aria-hidden="true"/>
 <div className="container hero-inner"><div className="hero-copy">
 <div className="eyebrow light"><span/> INDEPENDENT ANALYTICS CONSULTANCY <i/> DATA · AI · GEOSPATIAL</div>
 <h1>Better data. <em>Clearer decisions.</em><br/>Stronger, more resilient systems.</h1>
