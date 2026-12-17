@@ -1429,3 +1429,32 @@ a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #8fd
 .privacy-note{margin-top:28px;padding:16px 18px;background:#f7f9fb;border-left:3px solid #8eb99b;font-size:12px!important}
 .privacy-footer-link{margin-top:24px;padding-top:18px;border-top:1px solid #e7eee8;font-size:13px;font-weight:700}
 @media(max-width:700px){.privacy-contents ol{columns:1}.privacy-container{max-width:100%}.privacy-contents{padding:18px}}
+
+
+/* Detailed case studies and editorial article index */
+.study-detail-hero{background:linear-gradient(120deg,#08283a,#0d4350);color:#fff}
+.study-detail-hero h1 em{color:#9bd7b0;font-style:normal}
+.study-detail-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.study-detail-tags span{border:1px solid #ffffff38;border-radius:3px;padding:7px 10px;color:#d8ebe3;font:10px var(--mono)}
+.study-detail-content{max-width:980px;margin:0 auto}
+.study-detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-bottom:55px}
+.study-detail-grid>section,.study-methods,.study-results,.study-limitations{padding:28px;background:#f5f8f6;border:1px solid #e2ebe5;border-radius:8px}
+.study-detail-content h2{font-size:clamp(23px,3vw,32px);color:#102f43;margin:12px 0}
+.study-detail-content p,.study-detail-content li{font-size:14px;line-height:1.8;color:#596d78}
+.study-workflow{margin:50px 0}
+.study-workflow ol{list-style:none;padding:0;margin:25px 0}
+.study-workflow li{display:grid;grid-template-columns:48px 1fr;gap:16px;padding:18px 0;border-top:1px solid #e3ebe6}
+.study-workflow li>span{font:12px var(--mono);color:#16803c}
+.study-workflow li strong{color:#12374a}
+.study-workflow li p{margin:6px 0 0}
+.study-methods,.study-results,.study-limitations{margin:20px 0}
+.study-detail-actions{display:flex;flex-wrap:wrap;gap:12px;margin:36px 0}
+.study-detail-actions a{padding:12px 16px;background:#0b3045;color:#fff;border-radius:3px;font-size:12px;text-decoration:none}
+.published-insights-section{padding:25px 0 75px;background:#f4f8f5}
+.published-insights-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:24px}
+.published-insights-grid article{background:#fff;border:1px solid #e0e9e2;padding:25px;border-radius:7px}
+.published-insights-grid article>span{font:9px var(--mono);color:#16803c;letter-spacing:.8px}
+.published-insights-grid h3{font-size:20px;color:#102f43;margin:15px 0 10px}
+.published-insights-grid p{font-size:13px;line-height:1.7;color:#647781}
+.published-insights-grid a{display:inline-block;margin-top:12px;color:#167345;font-size:12px;font-weight:700}
+@media(max-width:760px){.study-detail-grid,.published-insights-grid{grid-template-columns:1fr}.study-detail-grid>section,.study-methods,.study-results,.study-limitations{padding:22px}.study-detail-actions a{flex:1 1 100%;text-align:center}}
