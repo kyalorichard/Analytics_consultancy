@@ -1413,3 +1413,20 @@ a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #8fd
 @media(max-width:950px){.services-dir-hero-layout{grid-template-columns:1fr .65fr}.services-dir-visual{transform:scale(.82)}.services-dir-delivery-grid{grid-template-columns:repeat(3,1fr);border-bottom:0}.services-dir-delivery-grid article{min-height:160px;border-bottom:1px solid #d6e3d9}.services-dir-delivery-grid article:nth-child(3){border-right:0}.services-dir-delivery-grid article:nth-child(4){padding-left:0}.services-dir-integrated{gap:35px}}
 @media(max-width:700px){.services-dir-hero{padding:47px 20px 20px}.services-dir-hero-layout{grid-template-columns:1fr;gap:0;padding:28px 0 24px}.services-dir-hero h1{font-size:clamp(44px,12vw,58px);letter-spacing:-1.8px}.services-dir-hero-layout>div:first-child>p{font-size:13px}.services-dir-visual{height:235px;transform:scale(.76);margin:-5px 0 -15px}.services-dir-proof{grid-template-columns:1fr 1fr;gap:16px 0;padding:17px 0}.services-dir-proof>div{padding:0 10px;border:0}.services-dir-proof>div:nth-child(odd){padding-left:0}.services-dir-proof b{font-size:19px}.services-dir-intro{padding:48px 20px;grid-template-columns:1fr;gap:15px}.services-dir-catalogue,.services-dir-experience{padding:57px 20px}.services-dir-section-head{display:block;margin-bottom:25px}.services-dir-section-head>p{margin-top:13px}.services-dir-cards{grid-template-columns:1fr;gap:12px}.services-dir-card{min-height:0;padding:22px 20px 18px}.services-dir-card h3{font-size:19px}.services-dir-capabilities ul{gap:8px 12px}.services-dir-delivery{padding:56px 20px}.services-dir-delivery-grid{grid-template-columns:1fr;border-top:0}.services-dir-delivery-grid article,.services-dir-delivery-grid article:not(:first-child),.services-dir-delivery-grid article:nth-child(4){min-height:0;padding:17px 0;border-right:0;border-bottom:1px solid #d6e3d9}.services-dir-delivery-grid h3{margin:8px 0 5px}.services-dir-projects{grid-template-columns:1fr}.services-dir-integrated{padding:52px 20px;grid-template-columns:1fr;gap:28px}.services-dir-integrated-list{padding:20px}.services-dir-cta{padding:49px 20px}}
 @media(prefers-reduced-motion:reduce){.services-dir-card{transition:none}.services-dir-card:hover{transform:none}}
+
+
+/* Engagement model cards: tailored vector artwork */
+.engagement-detail{padding:0;overflow:hidden;display:flex;flex-direction:column;transition:transform .22s ease,box-shadow .22s ease}
+.engagement-detail:hover{transform:translateY(-3px);box-shadow:0 16px 38px rgba(12,47,66,.09)}
+.engagement-art{width:100%;aspect-ratio:560/230;overflow:hidden;background:#0b3045}
+.engagement-art svg{display:block;width:100%;height:100%}
+.engagement-card-body{padding:25px 28px 29px}
+.engagement-card-body>span{font:10px var(--mono);letter-spacing:1.2px;color:#16803c}
+.engagement-card-body h2{font-size:23px;color:#102f43;margin:12px 0 10px;line-height:1.25}
+.engagement-card-body>strong{display:block;font-size:12px;line-height:1.65;color:#16803c}
+.engagement-card-body p{font-size:13px;line-height:1.7;color:#617580}
+.engagement-card-body h3{font-size:12px;color:#102f43;margin:20px 0 9px}
+.engagement-card-body ul{padding-left:18px;margin:0}
+.engagement-card-body li{font-size:12px;line-height:1.8;color:#617580}
+@media(max-width:760px){.engagement-card-body{padding:22px}.engagement-card-body h2{font-size:21px}}
+@media(prefers-reduced-motion:reduce){.engagement-detail{transition:none}.engagement-detail:hover{transform:none}}
