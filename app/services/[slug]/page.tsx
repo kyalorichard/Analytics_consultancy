@@ -37,6 +37,16 @@ export default function ServiceDetail({params}:{params:{slug:string}}){
  const resources=relatedResources[s.slug]||[];
  const serviceIndex=services.findIndex(x=>x.slug===s.slug)+1;
  const serviceNumber=String(serviceIndex).padStart(2,"0");
+ const serviceVisuals:Record<string,{label:string;steps:string[];outputs:string[];caption:string}>={
+ "data-analytics":{label:"ANALYTICAL INTELLIGENCE",steps:["DATA","QUALITY","ANALYSIS","INSIGHT"],outputs:["Validated datasets","Statistical findings","Decision brief"],caption:"Evidence to decision"},
+ "dashboard-development":{label:"REPORTING INTERFACE",steps:["SOURCES","DATA MODEL","VISUALS","ACTIONS"],outputs:["KPI scorecards","Interactive views","Refresh workflow"],caption:"Indicators to action"},
+ "ai-machine-learning":{label:"PREDICTIVE MODELLING",steps:["PROBLEM","FEATURES","MODEL","VALIDATION"],outputs:["Baseline benchmark","Validated model","Explainability"],caption:"Modelled, tested, explained"},
+ "geospatial-analytics":{label:"SPATIAL INTELLIGENCE",steps:["EARTH OBS.","GIS LAYERS","SPATIAL MODEL","MAP OUTPUT"],outputs:["Harmonised layers","Risk or suitability maps","Spatial workflow"],caption:"Location-based evidence"},
+ "data-engineering":{label:"DATA PIPELINE",steps:["API / FILES","INGESTION","TRANSFORM","DATA STORE"],outputs:["Automated pipelines","Quality checks","Analytics-ready data"],caption:"Reliable data foundations"},
+ "mlops":{label:"MODEL LIFECYCLE",steps:["PACKAGE","TEST","DEPLOY","MONITOR"],outputs:["Model/API service","CI/CD workflow","Monitoring plan"],caption:"From prototype to service"},
+ "research-statistical-analysis":{label:"RESEARCH WORKFLOW",steps:["DESIGN","SAMPLING","STATISTICS","INFERENCE"],outputs:["Analysis plan","Reproducible scripts","Scientific report"],caption:"Methods to defensible findings"}
+ };
+ const visual=serviceVisuals[s.slug];
  return <main className="editorial-page service-page"><SiteHeader/><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(jsonLd).replace(/</g,"\\u003c")}}/>
  <section className="editorial-hero service-hero">
    <div className="service-hero-orbit" aria-hidden="true"/><div className="service-hero-inner">
@@ -47,7 +57,7 @@ export default function ServiceDetail({params}:{params:{slug:string}}){
      <div className="hero-actions"><Link className="button button-primary" href="/#contact">Discuss a project <span aria-hidden="true">↗</span></Link><Link className="button button-ghost" href="#relevant-work">Explore relevant work <span aria-hidden="true">↓</span></Link></div>
      <div className="service-hero-foot"><span>RESEARCH-LED</span><i/><span>METHOD-DRIVEN</span><i/><span>OUTCOME-FOCUSED</span></div>
     </div>
-    <div className="service-hero-art" aria-hidden="true"><div className="service-art-ring ring-one"/><div className="service-art-ring ring-two"/><div className="service-art-ring ring-three"/><div className="service-art-core"><span>{serviceNumber}</span><small>RK<br/>ANALYTICS</small></div><div className="service-art-tag tag-one">01 <b>INSIGHT</b></div><div className="service-art-tag tag-two">02 <b>METHOD</b></div><div className="service-art-tag tag-three">03 <b>IMPACT</b></div></div>
+    <div className="service-hero-art service-hero-artwork"><div className="service-artwork-head"><span>RK / SYSTEM MAP</span><b>{visual.label}</b></div><div className="service-artwork-flow">{visual.steps.map((step,i)=><div className="service-artwork-step" key={step}><span>0{i+1}</span><strong>{step}</strong>{i<visual.steps.length-1&&<i aria-hidden="true">→</i>}</div>)}</div><div className="service-artwork-output"><span>DELIVERY OUTPUTS</span>{visual.outputs.map((output,i)=><div key={output}><b>0{i+1}</b>{output}<i aria-hidden="true">↗</i></div>)}</div><div className="service-artwork-foot"><span>{visual.caption}</span><b>{serviceNumber} / 07</b></div></div>
    </div>
  </section>
  <nav className="service-subnav" aria-label="On this page"><div><span>EXPLORE THIS SERVICE</span><a href="#capabilities">Capabilities</a><a href="#approach">Our approach</a><a href="#deliverables">Deliverables</a><a href="#relevant-work">Relevant work</a><a href="#faqs">FAQs</a></div></nav>
