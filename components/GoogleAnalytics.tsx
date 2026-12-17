@@ -28,7 +28,11 @@ export default function GoogleAnalytics(){
   },[]);
 
   useEffect(()=>{
-    if(!GA_ID||consent!=="granted"||typeof window.gtag!=="function")return;
+    if(!GA_ID||consent!=="granted")return;
+    window.dataLayer=window.dataLayer||[];
+    if(typeof window.gtag!=="function"){
+      window.gtag=(...args:unknown[])=>{window.dataLayer.push(args);};
+    }
     window.gtag("event","page_view",{
       page_path:pathname,
       page_location:window.location.href,
@@ -40,7 +44,7 @@ export default function GoogleAnalytics(){
     if(!GA_ID||consent!=="granted")return;
     const trackClick=(event:MouseEvent)=>{
       const target=event.target;
-      if(!(target instanceof Element))return;
+      if(!(target instanceof Element)||typeof window.gtag!=="function")return;
       const link=target.closest("a");
       if(!link)return;
       const href=link.getAttribute("href")||"";
@@ -60,7 +64,7 @@ export default function GoogleAnalytics(){
     };
     const trackForm=(event:SubmitEvent)=>{
       const form=event.target;
-      if(form instanceof HTMLFormElement&&form.id==="consultancy-enquiry-form"){
+      if(form instanceof HTMLFormElement&&form.id==="consultancy-enquiry-form"&&typeof window.gtag==="function"){
         window.gtag("event","enquiry_form_attempt",{form_id:form.id});
       }
     };
