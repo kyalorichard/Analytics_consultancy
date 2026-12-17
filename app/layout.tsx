@@ -2,7 +2,7 @@ import type {Metadata} from "next";
 import "./globals.css";
 import GoogleAnalytics from "../components/GoogleAnalytics";
 
-const siteUrl="https://www.richardkyalo.com";
+const siteUrl=(process.env.NEXT_PUBLIC_SITE_URL||"https://www.richardkyalo.com").replace(/\/+$/,"");
 
 export const metadata:Metadata={
   metadataBase:new URL(siteUrl),
