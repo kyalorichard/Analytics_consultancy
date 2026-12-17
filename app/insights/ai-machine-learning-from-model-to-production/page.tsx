@@ -8,7 +8,7 @@ const title="From Predictive Modelling to Production: A Practical Guide to AI an
 const description="Learn how to take an AI and machine learning project from problem definition and data preparation through model validation, deployment, monitoring and responsible use.";
 
 export const metadata:Metadata={
-  title:"AI and Machine Learning Consultancy: From Predictive Modelling to Production | Richard Kyalo",
+  title:"AI and Machine Learning: From Predictive Modelling to Production",
   description,
   alternates:{canonical:"/insights/ai-machine-learning-from-model-to-production"},
   keywords:["AI and machine learning consultancy","predictive modelling","machine learning deployment","MLOps","model validation","production machine learning","data science consultancy"],

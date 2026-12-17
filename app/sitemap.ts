@@ -14,6 +14,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: siteUrl + "/services/mlops", changeFrequency: "monthly", priority: 0.85 },
     { url: siteUrl + "/services/research-statistical-analysis", changeFrequency: "monthly", priority: 0.85 },
     { url: siteUrl + "/case-studies", changeFrequency: "monthly", priority: 0.9 },
+    ...["small-ruminants-methane-analytics","indigenous-sheep-goat-phenotypic-analytics-mali","date-palm-land-suitability-abu-dhabi","soil-erosion-risk-assessment-central-asia","eu-see-early-warning-dashboard","immunisation-defaulter-prediction-uganda"].map(slug => ({ url: siteUrl + "/case-studies/" + slug, changeFrequency: "monthly" as const, priority: 0.8 })),
+    { url: siteUrl + "/contact", changeFrequency: "yearly", priority: 0.5 },
     { url: siteUrl + "/engagements", changeFrequency: "monthly", priority: 0.9 },
     { url: siteUrl + "/insights", changeFrequency: "monthly", priority: 0.8 },
     { url: siteUrl + "/insights/power-bi-dashboard-development", changeFrequency: "monthly", priority: 0.75 },

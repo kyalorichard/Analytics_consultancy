@@ -42,6 +42,8 @@ const studies=[
 {n:"06",type:"PREDICTIVE ANALYTICS · UGANDA",title:"Immunisation Defaulter Prediction",summary:"A predictive analytics workflow using longitudinal immunisation programme records to identify patterns associated with missed or delayed follow-up and support programme planning.",problem:"Immunisation teams need to prioritise follow-up for children at risk of missing scheduled doses while working with large, longitudinal service datasets.",scope:"A longitudinal Uganda programme dataset containing approximately 1,048,575 records, prepared for predictive feature engineering and model development.",method:"Data preparation, longitudinal feature engineering, supervised learning and automated model comparison using H2O AutoML, with performance assessment to inform model selection.",outputs:"A predictive modelling workflow with a reported final accuracy of 79.1% on the evaluated dataset. The result should be interpreted alongside class balance, validation design and the operational cost of missed and false alerts.",tools:"Python · H2O AutoML · Longitudinal data · Predictive modelling · Model evaluation",service:"/services/ai-machine-learning",serviceLabel:"AI & machine learning"}
 ];
 
+const studySlugs:Record<string,string>={"01":"small-ruminants-methane-analytics","02":"indigenous-sheep-goat-phenotypic-analytics-mali","03":"date-palm-land-suitability-abu-dhabi","04":"soil-erosion-risk-assessment-central-asia","05":"eu-see-early-warning-dashboard","06":"immunisation-defaulter-prediction-uganda"};
+
 const caseStudiesJsonLd={
   "@context":"https://schema.org",
   "@type":"CollectionPage",
@@ -79,7 +81,7 @@ export default function CaseStudies(){return <main className="editorial-page">
       <div className="expanded-case-number">{s.n}</div>
       <div className="expanded-case-main">
         <span>{s.type}</span>
-        <h2>{s.title}</h2>
+        <h2><Link href={`/case-studies/${studySlugs[s.n]}`}>{s.title}</Link></h2>
         <p className="expanded-case-summary">{s.summary}</p>
         <div className="expanded-case-grid">
           <div><h3>Challenge</h3><p>{s.problem}</p></div>
@@ -87,7 +89,7 @@ export default function CaseStudies(){return <main className="editorial-page">
           <div><h3>Methods & analytical approach</h3><p>{s.method}</p></div>
           <div><h3>Outputs & evidence</h3><p>{s.outputs}</p></div>
         </div>
-        <div className="expanded-case-tools">{s.tools}</div>
+        <div className="expanded-case-tools">{s.tools}</div><p className="case-study-service-link"><Link href={`/case-studies/${studySlugs[s.n]}`}>Read full case study: methods, workflow and results ↗</Link></p>
         <p className="case-study-service-link">Related service: <Link href={s.service}>{s.serviceLabel} ↗</Link></p>
       </div>
     </article>)}</div>

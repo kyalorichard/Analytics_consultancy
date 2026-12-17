@@ -8,7 +8,7 @@ const title="How to Develop Effective Power BI Dashboards for Better Decision-Ma
 const description="A practical guide to planning Power BI dashboards, defining KPIs, preparing reliable data, designing useful visualisations and maintaining trusted business intelligence reports.";
 
 export const metadata:Metadata={
-  title:"Power BI Dashboard Development: A Practical Guide | Richard Kyalo",
+  title:"Power BI Dashboard Development: A Practical Guide",
   description,
   alternates:{canonical:"/insights/power-bi-dashboard-development"},
   keywords:["Power BI dashboard development","Power BI consultancy","business intelligence dashboards","KPI dashboard design","automated reporting","data visualisation consultancy"],

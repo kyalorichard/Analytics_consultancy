@@ -8,7 +8,7 @@ const title="Geospatial Analytics, GIS and Remote Sensing: A Practical Guide for
 const description="A practical guide to using GIS, satellite imagery, spatial statistics and remote sensing workflows to analyse environmental, agricultural and development challenges.";
 
 export const metadata:Metadata={
-  title:"Geospatial Analytics, GIS and Remote Sensing: A Practical Guide | Richard Kyalo",
+  title:"Geospatial Analytics, GIS and Remote Sensing: A Practical Guide",
   description,
   alternates:{canonical:"/insights/geospatial-analytics-gis-remote-sensing"},
   keywords:["geospatial analytics consultancy","GIS consultancy","remote sensing analysis","spatial statistics","satellite imagery analysis","Google Earth Engine","environmental modelling","agricultural analytics"],
