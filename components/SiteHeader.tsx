@@ -26,7 +26,7 @@ export default function SiteHeader(){
     </Link>
     <nav id="primary-navigation" aria-label="Main navigation" className={menuOpen?"nav nav-open":"nav"}>
       {navigation.map(item=><Link key={item.href} href={item.href} onClick={()=>setMenuOpen(false)} aria-current={(item.kind==="route"&&pathname===item.href)||(item.label==="Portfolio"&&pathname==="/case-studies")?"page":undefined}>{item.label}</Link>)}
-      <Link className="nav-cta" href="/#contact" onClick={()=>setMenuOpen(false)}>Book a consultation <CalendarDays size={15}/></Link>
+      <Link className="nav-cta" href="/contact" onClick={()=>setMenuOpen(false)}>Book a consultation <CalendarDays size={15}/></Link>
     </nav>
     <GoogleTranslate/>
     <button type="button" className="menu-toggle" onClick={()=>setMenuOpen(value=>!value)} aria-label={menuOpen?"Close navigation menu":"Open navigation menu"} aria-expanded={menuOpen} aria-controls="primary-navigation">{menuOpen?<X/>:<Menu/>}</button>
