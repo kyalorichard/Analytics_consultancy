@@ -1,5 +1,5 @@
 "use client";
-import {useEffect,useState} from "react";
+import {useState} from "react";
 import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
 import {ArrowUpRight,Pause,Play,BrainCircuit,ChartNoAxesCombined,Globe2,Layers3,Database,FlaskConical,Code2,Mail,Github,ChevronRight,Sparkles,Workflow,MapPinned,MessageCircle,Sprout,Satellite,Activity,Target,Users,Laptop,} from "lucide-react";
@@ -21,19 +21,10 @@ const projects=[
 {no:"05",theme:"digital",category:"Digital democracy · Early warning",title:"EU SEE Early Warning Mechanism Dashboard",desc:"An interactive monitoring and analysis platform developed for the EU SEE initiative, bringing structured event intelligence, geographic exploration and trend analysis into a single dashboard.",challenge:"Monitoring digital democracy and civic-space developments requires analysts to organise diverse event reports, examine patterns across countries and time, and distinguish positive and negative developments.",scope:"A structured event dataset explored through region, country, alert type, enabling principle, impact and reporting-period dimensions, with dedicated views for positive and negative events.",approach:"A Streamlit and Plotly dashboard supported by data preparation and multilingual text-analysis workflows, including LLM-assisted extraction of actors, subjects, mechanisms, event types and severity.",delivery:"A launched dashboard with overview metrics, event exploration, geographic visualisation and user guidance, supporting evidence-led monitoring and analytical review.",stack:"Python · Streamlit · Plotly · NLP · LLM-assisted extraction · Geospatial visualisation"},
 {no:"06",theme:"health",category:"Predictive analytics · Uganda",title:"Immunisation Defaulter Prediction",desc:"A predictive analytics workflow using longitudinal immunisation programme records to identify patterns associated with missed or delayed follow-up and support programme planning.",challenge:"Immunisation teams need to prioritise follow-up for children at risk of missing scheduled doses while working with large, longitudinal service datasets.",scope:"A longitudinal Uganda programme dataset containing approximately 1,048,575 records, prepared for predictive feature engineering and model development.",approach:"Data preparation, longitudinal feature engineering, supervised learning and automated model comparison using H2O AutoML, with performance assessment to inform model selection.",delivery:"A predictive modelling workflow with a reported final accuracy of 79.1% on the evaluated dataset. The result should be interpreted alongside class balance, validation design and the operational cost of missed and false alerts.",stack:"Python · H2O AutoML · Longitudinal data · Predictive modelling · Model evaluation"}
 ];
-const heroSlides=[
-{image:"https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1500&q=88",label:"Agriculture & food systems"},
-{image:"https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1500&q=88",label:"Data science & analytics"},
-{image:"https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1500&q=88",label:"Satellite & geospatial intelligence"},
-{image:"https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1500&q=88",label:"Climate resilience & landscapes"},
-{image:"https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=1500&q=88",label:"Sustainable agriculture & ecosystems"}
-];
+
 const projectFilters=[{label:"All projects",value:"all"},{label:"Agriculture & livestock",value:"agri"},{label:"Environment & geospatial",value:"environment"},{label:"Digital intelligence",value:"digital"},{label:"Public health",value:"health"}];
 const capabilities=["Python & R","Machine Learning","Statistical Modelling","Geospatial Analytics","Remote Sensing","Data Engineering","Power BI","SQL & Databases","NLP & LLMs","Cloud Architecture"];
 export default function Home(){
-const [heroSlide,setHeroSlide]=useState(0);
-const [heroPaused,setHeroPaused]=useState(false);
-useEffect(()=>{if(heroPaused)return;const timer=window.setInterval(()=>setHeroSlide(current=>(current+1)%heroSlides.length),5000);return()=>window.clearInterval(timer);},[heroPaused]);
 const [projectFilter,setProjectFilter]=useState("all");
 const [form,setForm]=useState({name:"",email:"",organisation:"",service:"AI & Machine Learning",message:""});
 
@@ -51,7 +42,7 @@ setForm({name:"",email:"",organisation:"",service:"AI & Machine Learning",messag
 return <main id="top" tabIndex={-1}>
 <a className="skip-link" href="#top">Skip to main content</a>
 <SiteHeader/>
-<section className="hero hero-showcase hero-reworked"><div className="hero-background-photos" aria-hidden="true">{heroSlides.map((slide,index)=><div key={slide.label} className={index===heroSlide?"hero-background-photo is-active":"hero-background-photo"} style={{backgroundImage:`url(${slide.image})`}}/>)}</div><div className="hero-grid" aria-hidden="true"/>
+<section className="hero hero-showcase hero-reworked"><div className="hero-grid" aria-hidden="true"/><div className="hero-grid" aria-hidden="true"/>
 <div className="container hero-inner"><div className="hero-copy">
 <div className="eyebrow light"><span/> INDEPENDENT ANALYTICS CONSULTANCY <i/> DATA · AI · GEOSPATIAL</div>
 <h1>Better data. <em>Clearer decisions.</em><br/>Stronger, more resilient systems.</h1>
@@ -60,7 +51,12 @@ return <main id="top" tabIndex={-1}>
 <div className="hero-actions"><a className="button button-primary" href="#work">Explore selected work <ArrowUpRight size={17}/></a><a className="button button-ghost" href="#contact">Discuss a project <ChevronRight size={17}/></a></div>
 <div className="hero-note"><span className="note-line"/>Scientific rigour. Practical solutions. Measurable value.</div>
 </div>
-<div className="hero-background-caption"><span>AREAS OF FOCUS</span><strong>{heroSlides[heroSlide].label}</strong><span className="hero-rotation-controls"><span>{String(heroSlide+1).padStart(2,"0")} / {String(heroSlides.length).padStart(2,"0")}</span><button type="button" onClick={()=>setHeroPaused(value=>!value)} aria-label={heroPaused?"Play rotating banner images":"Pause rotating banner images"}>{heroPaused?<Play size={14}/>:<Pause size={14}/>}</button></span></div>
+<div className="home-hero-visual" aria-label="Illustration of a research-to-decision analytics workflow">
+<div className="hero-visual-topline"><span>ANALYTICS DELIVERY SYSTEM</span><span><i/> ACTIVE WORKFLOW</span></div>
+<div className="hero-visual-network" aria-hidden="true"><div className="hero-network-ring ring-one"/><div className="hero-network-ring ring-two"/><div className="hero-network-core"><span>RK</span><small>ANALYTICS</small></div><span className="hero-network-node node-data">DATA</span><span className="hero-network-node node-model">MODEL</span><span className="hero-network-node node-insight">INSIGHT</span><span className="hero-network-node node-impact">IMPACT</span></div>
+<div className="hero-visual-metrics"><div><span>01 / UNDERSTAND</span><strong>Research questions</strong><small>Context · evidence · scope</small></div><div><span>02 / ANALYSE</span><strong>Methods & models</strong><small>Statistics · AI · spatial data</small></div><div><span>03 / DELIVER</span><strong>Decision support</strong><small>Insights · tools · systems</small></div></div>
+<div className="hero-visual-foot"><span>REPRODUCIBLE METHODS</span><span>VALIDATED OUTPUTS</span><span>APPLIED IMPACT</span></div>
+</div>
 <div className="hero-bottom"><span>RESEARCH-LED ANALYTICS</span><span>AGRICULTURE · CLIMATE · DEVELOPMENT</span><span>EAST AFRICA · GLOBAL COLLABORATION</span></div>
 </div></section>
 <section className="intro section-pad"><div className="container intro-grid"><div className="section-kicker">01 / THE OPPORTUNITY</div><div><h2>Better questions.<br/><span>Stronger evidence.</span></h2><p className="intro-text">Data creates value when it is transformed into knowledge people can act on. I work across the analytical lifecycle — from research design and data engineering to advanced modelling, visualisation and deployment — to help organisations make confident, evidence-informed decisions.</p><a className="text-link" href="#approach">Discover the approach <ArrowUpRight size={16}/></a></div></div></section>
