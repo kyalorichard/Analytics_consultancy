@@ -77,8 +77,9 @@ export default function CaseStudies(){return <main className="editorial-page">
     <p>Selected research and consultancy projects across livestock, agriculture, environmental systems, governance and public health. Each case study connects the challenge and data context to the analytical methods, outputs and documented evidence, without disclosing sensitive client information.</p>
   </section>
   <section className="editorial-content">
-    <div className="case-study-list">{studies.map(s=><article className="expanded-case" id={`case-study-${s.n}`} key={s.n}>
+    <div className="case-study-portfolio-intro"><div><span>SELECTED PORTFOLIO</span><strong>06</strong><small>documented projects</small></div><p>Each project is presented through its problem context, data scope, analytical methods, outputs and interpretation. Select a study to explore the full technical account.</p></div><div className="case-study-list">{studies.map(s=><article className={`expanded-case portfolio-case portfolio-case-${s.n}`} id={`case-study-${s.n}`} key={s.n}>
       <div className="expanded-case-number">{s.n}</div>
+      <div className="portfolio-case-art" aria-hidden="true"><div className="portfolio-art-grid"/><div className="portfolio-art-orbit orbit-a"/><div className="portfolio-art-orbit orbit-b"/><div className="portfolio-art-core"><span>{s.n}</span><small>RK / CASE</small></div><div className="portfolio-art-caption">{s.type.split(" · ")[0]}</div></div>
       <div className="expanded-case-main">
         <span>{s.type}</span>
         <h2><Link href={`/case-studies/${studySlugs[s.n]}`}>{s.title}</Link></h2>
