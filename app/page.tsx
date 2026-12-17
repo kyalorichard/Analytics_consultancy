@@ -2,7 +2,7 @@
 import {useState} from "react";
 import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
-import {ArrowUpRight,Pause,Play,BrainCircuit,ChartNoAxesCombined,Globe2,Layers3,Database,FlaskConical,Code2,Mail,Github,ChevronRight,Sparkles,Workflow,MapPinned,MessageCircle,Sprout,Satellite,Activity,Target,Users,Laptop,} from "lucide-react";
+import {ArrowUpRight,BrainCircuit,ChartNoAxesCombined,Globe2,Layers3,Database,FlaskConical,Code2,Mail,Github,ChevronRight,Sparkles,Workflow,MapPinned,MessageCircle,Sprout,Satellite,Activity,Target,Users,Laptop,} from "lucide-react";
 const services=[
 {icon:BrainCircuit,no:"01",title:"Artificial Intelligence & Machine Learning",desc:"Predictive modelling, classification, forecasting, deep learning and explainable AI, with model evaluation designed around generalisation and decision relevance.",tags:["Predictive AI","AutoML","Deep learning","Explainable AI"]},
 {icon:ChartNoAxesCombined,no:"02",title:"Advanced Statistical Analytics",desc:"Applied and spatial statistics, Bayesian analysis, experimental design, multivariate methods, longitudinal modelling and rigorous statistical inference.",tags:["Bayesian methods","Mixed-effects models","Spatial statistics","Causal analysis"]},
