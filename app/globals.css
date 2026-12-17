@@ -1569,3 +1569,9 @@ a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #8fd
 .study-visual-footer>strong{color:#234657;font-size:11px;line-height:1.5}
 @media(max-width:760px){.case-study-portfolio-intro{grid-template-columns:1fr;gap:12px;padding:20px}.portfolio-case{grid-template-columns:26px minmax(0,1fr);gap:12px;padding:22px 0}.portfolio-case .expanded-case-number{grid-column:1;grid-row:1}.portfolio-case-art{grid-column:2;grid-row:1;min-height:150px}.portfolio-case .expanded-case-main{grid-column:2;grid-row:2}.study-visual-summary{padding:18px}.study-visual-stages{grid-template-columns:1fr 1fr;gap:8px}.study-visual-stage{min-height:92px}.study-visual-stage:nth-child(2)>i{display:none}.study-visual-footer{display:block}.study-visual-footer>strong{display:block;margin-top:8px}}
 @media(prefers-reduced-motion:reduce){.portfolio-case-art *{scroll-behavior:auto}}
+
+/* Enquiry conversion: contextual service selection and form guidance */
+.form-intro-note{margin:9px 0 0!important;max-width:560px;color:#a9c1c5!important;font:11px/1.65 var(--sans)!important;letter-spacing:0!important}
+.contact-form .form-heading{display:block}
+.contact-form .form-heading>span{display:block}
+@media(max-width:700px){.form-intro-note{font-size:10px!important}}
