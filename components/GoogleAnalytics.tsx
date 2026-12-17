@@ -1,6 +1,6 @@
 "use client";
 
-import {useEffect,useState} from "react";
+import {useEffect,useRef,useState} from "react";
 import {usePathname} from "next/navigation";
 import Script from "next/script";
 
@@ -17,6 +17,7 @@ const CONSENT_KEY="rk-analytics-consent";
 export default function GoogleAnalytics(){
   const pathname=usePathname();
   const [consent,setConsent]=useState<"pending"|"granted"|"denied">("pending");
+  const firstPageView=useRef(true);
 
   useEffect(()=>{
     try{
@@ -29,10 +30,11 @@ export default function GoogleAnalytics(){
 
   useEffect(()=>{
     if(!GA_ID||consent!=="granted")return;
-    window.dataLayer=window.dataLayer||[];
-    if(typeof window.gtag!=="function"){
-      window.gtag=(...args:unknown[])=>{window.dataLayer.push(args);};
+    if(firstPageView.current){
+      firstPageView.current=false;
+      return;
     }
+    if(typeof window.gtag!=="function")return;
     window.gtag("event","page_view",{
       page_path:pathname,
       page_location:window.location.href,
@@ -49,9 +51,9 @@ export default function GoogleAnalytics(){
       if(!link)return;
       const href=link.getAttribute("href")||"";
       if(href.startsWith("mailto:")){
-        window.gtag("event","contact_email_click",{link_url:href});
+        window.gtag("event","contact_email_click");
       }else if(href.startsWith("tel:")){
-        window.gtag("event","contact_phone_click",{link_url:href});
+        window.gtag("event","contact_phone_click");
       }else if(href.startsWith("http")){
         try{
           if(new URL(link.href).origin!==window.location.origin){
@@ -89,7 +91,7 @@ export default function GoogleAnalytics(){
         <>
           <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive"/>
           <Script id="google-analytics-init" strategy="afterInteractive">
-            {`window.dataLayer=window.dataLayer||[];function gtag(){window.dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config','${GA_ID}',{send_page_view:false});`}
+            {`window.dataLayer=window.dataLayer||[];function gtag(){window.dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config','${GA_ID}',{});`}
           </Script>
         </>
       )}
