@@ -44,6 +44,14 @@ npm run dev
 ```
 Open http://localhost:3000.
 
+## Validation
+```bash
+npm run typecheck
+npm run build
+```
+
+GitHub Actions runs the TypeScript check and production build on pushes and pull requests targeting `development` and `main`.
+
 ## Production build
 ```bash
 npm run build
