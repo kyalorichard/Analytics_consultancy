@@ -30,6 +30,6 @@ export default function CaseStudyDetail({params}:{params:{slug:string}}){
  <section className="study-methods"><span className="section-kicker">04 / METHODS</span><h2>Technical approach</h2><ul>{s.methods.map(x=><li key={x}>{x}</li>)}</ul></section>
  <section className="study-results"><span className="section-kicker">05 / RESULTS & DELIVERABLES</span><h2>What the work produced.</h2><p>{s.result}</p><ul>{s.outputs.map(x=><li key={x}>{x}</li>)}</ul></section>
  <section className="study-limitations"><span className="section-kicker">06 / INTERPRETATION</span><h2>Limitations and responsible use</h2><p>{s.limitations}</p></section>
- <div className="study-detail-actions"><Link href={s.service}>Explore {s.serviceName} ↗</Link><Link href="/#contact">Discuss a similar project ↗</Link><Link href="/case-studies">All case studies</Link></div></article>
+ <div className="study-detail-actions"><Link href={s.service}>Explore {s.serviceName} ↗</Link><Link href={`/contact?service=${s.service.split("/").pop()}`}>Discuss a similar project ↗</Link><Link href="/case-studies">All case studies</Link></div></article>
  <SiteFooter/></main>;
 }
