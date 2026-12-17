@@ -1583,7 +1583,7 @@ a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #8fd
 .hero-reworked .hero-photo-rotator:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,25,39,.88) 0%,rgba(4,32,45,.74) 48%,rgba(4,35,46,.58) 100%),linear-gradient(0deg,rgba(3,24,37,.45),transparent 55%)}
 .hero-reworked .hero-photo{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transform:scale(1.035);animation:heroPhotoCycle 40s ease-in-out infinite}
 .hero-reworked .hero-photo-agriculture{background-image:url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=2200&q=85");animation-delay:0s}
-.hero-reworked .hero-photo-livestock{background-image:url("https://images.unsplash.com/photo-1484557985045-edf25e08da73?auto=format&fit=crop&w=2200&q=85");animation-delay:-8s}
+.hero-reworked .hero-photo-ai{background-image:url("https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=2200&q=85");animation-delay:-8s}
 .hero-reworked .hero-photo-geospatial{background-image:url("https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=2200&q=85");animation-delay:-16s}
 .hero-reworked .hero-photo-data{background-image:url("https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=2200&q=85");animation-delay:-24s}
 .hero-reworked .hero-photo-climate{background-image:url("https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=2200&q=85");animation-delay:-32s}
