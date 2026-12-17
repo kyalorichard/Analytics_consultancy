@@ -1458,3 +1458,19 @@ a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #8fd
 .published-insights-grid p{font-size:13px;line-height:1.7;color:#647781}
 .published-insights-grid a{display:inline-block;margin-top:12px;color:#167345;font-size:12px;font-weight:700}
 @media(max-width:760px){.study-detail-grid,.published-insights-grid{grid-template-columns:1fr}.study-detail-grid>section,.study-methods,.study-results,.study-limitations{padding:22px}.study-detail-actions a{flex:1 1 100%;text-align:center}}
+
+/* Engagement model cards: tailored vector artwork */
+.engagement-detail{padding:0;overflow:hidden;display:flex;flex-direction:column;transition:transform .22s ease,box-shadow .22s ease}
+.engagement-detail:hover{transform:translateY(-3px);box-shadow:0 16px 38px rgba(12,47,66,.09)}
+.engagement-art{width:100%;aspect-ratio:560/230;overflow:hidden;background:#0b3045}
+.engagement-art svg{display:block;width:100%;height:100%}
+.engagement-card-body{padding:25px 28px 29px}
+.engagement-card-body>span{font:10px var(--mono);letter-spacing:1.2px;color:#16803c}
+.engagement-card-body h2{font-size:23px;color:#102f43;margin:12px 0 10px;line-height:1.25}
+.engagement-card-body>strong{display:block;font-size:12px;line-height:1.65;color:#16803c}
+.engagement-card-body p{font-size:13px;line-height:1.7;color:#617580}
+.engagement-card-body h3{font-size:12px;color:#102f43;margin:20px 0 9px}
+.engagement-card-body ul{padding-left:18px;margin:0}
+.engagement-card-body li{font-size:12px;line-height:1.8;color:#617580}
+@media(max-width:760px){.engagement-card-body{padding:22px}.engagement-card-body h2{font-size:21px}}
+@media(prefers-reduced-motion:reduce){.engagement-detail{transition:none}.engagement-detail:hover{transform:none}}
