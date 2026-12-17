@@ -18,6 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: siteUrl + "/insights", changeFrequency: "monthly", priority: 0.8 },
     { url: siteUrl + "/insights/power-bi-dashboard-development", changeFrequency: "monthly", priority: 0.75 },
     { url: siteUrl + "/insights/ai-machine-learning-from-model-to-production", changeFrequency: "monthly", priority: 0.75 },
+    { url: siteUrl + "/insights/geospatial-analytics-gis-remote-sensing", changeFrequency: "monthly", priority: 0.75 },
     { url: siteUrl + "/capability-statement", changeFrequency: "monthly", priority: 0.7 },
     { url: siteUrl + "/privacy", changeFrequency: "yearly", priority: 0.2 }
   ];
