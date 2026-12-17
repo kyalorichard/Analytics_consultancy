@@ -1151,3 +1151,19 @@ a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #8fd
 .about-experience p{margin:0;color:#c3d1d8;font-size:12px;line-height:1.7}
 @media(max-width:850px){.about-profile-section .about-grid{grid-template-columns:1fr;gap:30px}.about-profile-section .about-photo-wrap{max-width:440px;width:100%;min-height:340px}.about-profile-section .about-photo{min-height:340px}.about-degree-grid{grid-template-columns:1fr}.about-degree-grid article{min-height:0}.about-evidence-heading{display:block}.about-evidence-heading p{margin-top:8px}.about-experience{grid-template-columns:1fr;gap:10px}}
 @media(max-width:600px){.about-profile-section{padding-top:58px;padding-bottom:62px}.about-evidence{padding:18px;margin-top:36px}.about-profile-section .about-photo-wrap,.about-profile-section .about-photo{min-height:280px}.about-profile-section .about-links{flex-direction:column;align-items:flex-start}.about-experience{padding:18px}}
+
+/* Keep the complete consultancy wordmark and descriptor legible in the header,
+   matching the full lockup used in the footer. */
+.site-header .brand-logo{
+  width:clamp(350px,32vw,390px);
+  max-height:78px;
+  height:auto;
+  object-fit:contain;
+  object-position:left center;
+}
+@media(max-width:1000px){
+  .site-header .brand-logo{width:min(320px,42vw);max-height:70px}
+}
+@media(max-width:700px){
+  .site-header .brand-logo{width:min(285px,64vw);max-height:64px}
+}
