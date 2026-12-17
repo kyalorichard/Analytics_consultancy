@@ -25,7 +25,7 @@ export default function SiteHeader(){
     <Link href="/" className="brand" aria-label="RK Analytics Consultancy home" onClick={()=>setMenuOpen(false)}>
       <img className="brand-logo" src="/rk-logo.svg" alt="RK Analytics Consultancy"/>
     </Link>
-    <nav id="primary-navigation" aria-label="Main navigation" className={menuOpen?"nav nav-open":"nav"} aria-hidden={!menuOpen && typeof window !== "undefined" && window.matchMedia("(max-width: 900px)").matches}>
+    <nav id="primary-navigation" aria-label="Main navigation" className={menuOpen?"nav nav-open":"nav"}>
       {navigation.map(item=><Link key={item.href} href={item.href} onClick={()=>setMenuOpen(false)} aria-current={(item.kind==="route"&&pathname===item.href)||(item.label==="Portfolio"&&pathname==="/case-studies")?"page":undefined}>{item.label}</Link>)}
       <Link className="nav-cta" href="/contact" onClick={()=>setMenuOpen(false)}>Book a consultation <CalendarDays size={15}/></Link>
     </nav>
