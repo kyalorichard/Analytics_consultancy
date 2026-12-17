@@ -50,7 +50,9 @@ export default function GoogleAnalytics(){
       const link=target.closest("a");
       if(!link)return;
       const href=link.getAttribute("href")||"";
-      if(href.startsWith("mailto:")){
+      if(href.includes("wa.me")||href.includes("whatsapp.com")){
+        window.gtag("event","contact_whatsapp_click",{link_url:link.href});
+      }else if(href.startsWith("mailto:")){
         window.gtag("event","contact_email_click");
       }else if(href.startsWith("tel:")){
         window.gtag("event","contact_phone_click");
@@ -70,9 +72,20 @@ export default function GoogleAnalytics(){
         window.gtag("event","enquiry_form_attempt",{form_id:form.id});
       }
     };
+    let leadTracked=false;
+    const enquiryForm=document.getElementById("consultancy-enquiry-form");
+    const observer=enquiryForm?new MutationObserver(()=>{
+      if(leadTracked||typeof window.gtag!=="function")return;
+      if(enquiryForm.querySelector(".form-note")){
+        leadTracked=true;
+        window.gtag("event","generate_lead",{method:"website_enquiry_form",form_id:"consultancy-enquiry-form"});
+      }
+    }):null;
+    if(enquiryForm&&observer)observer.observe(enquiryForm,{childList:true,subtree:true});
     document.addEventListener("click",trackClick);
     document.addEventListener("submit",trackForm);
     return()=>{
+      observer?.disconnect();
       document.removeEventListener("click",trackClick);
       document.removeEventListener("submit",trackForm);
     };
