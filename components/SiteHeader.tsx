@@ -10,7 +10,7 @@ const navigation=[
   {label:"Home",href:"/",kind:"route"},
   {label:"Solutions",href:"/#solutions",kind:"anchor"},
   {label:"Who we support",href:"/#audiences",kind:"anchor"},
-  {label:"Services",href:"/#services",kind:"anchor"},
+  {label:"Services",href:"/services",kind:"route"},
   {label:"Portfolio",href:"/#work",kind:"anchor"},
   {label:"Insights",href:"/insights",kind:"route"},
   {label:"About",href:"/#about",kind:"anchor"},
