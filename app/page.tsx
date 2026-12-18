@@ -63,7 +63,7 @@ return <main id="top" tabIndex={-1}>
 <p className="hero-lede">Research-led data science, statistical modelling and digital solutions for organisations working across development, agriculture and the environment.</p>
 <div className="hero-actions"><a className="button button-primary" href="#work">View selected work <ArrowUpRight size={17}/></a><a className="button button-ghost" href="#contact">Discuss a project <ChevronRight size={17}/></a></div>
 </div>
-<div className="hero-process" aria-label="Five-stage analytical workflow from data acquisition to decision-ready outputs" style={{width:"100%",maxWidth:540,margin:"0 0 0 auto",padding:"25px 25px 18px",border:"1px solid rgba(222,239,235,.22)",borderRadius:12,background:"linear-gradient(150deg,rgba(7,43,58,.96),rgba(5,31,47,.94))",boxShadow:"0 24px 60px rgba(0,13,25,.28)"}}>
+<div className="hero-process" aria-label="Five-stage analytical workflow from data acquisition to decision-ready outputs" style={{width:"100%",maxWidth:540,margin:"0 0 0 auto",padding:"25px 25px 18px",border:"1px solid rgba(222,239,235,.22)",borderRadius:12,background:"transparent",boxShadow:"none",backdropFilter:"none"}}>
   <div style={{display:"flex",alignItems:"flex-start",justifyContent:"space-between",gap:14,paddingBottom:17,borderBottom:"1px solid rgba(220,241,236,.16)"}}>
     <div style={{display:"flex",flexDirection:"column",gap:7}}>
       <span style={{color:"#9bd8b0",font:"9px var(--mono)",letterSpacing:"1.5px"}}>THE ANALYTICAL WORKFLOW</span>
