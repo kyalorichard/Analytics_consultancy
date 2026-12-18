@@ -94,7 +94,31 @@ return <main id="top" tabIndex={-1}>
   </div>
 </div>
 </div></section>
-<section className="intro section-pad"><div className="container intro-grid"><div className="section-kicker">01 / THE OPPORTUNITY</div><div><h2>Better questions.<br/><span>Stronger evidence.</span></h2><p className="intro-text">Data creates value when it is transformed into knowledge people can act on. I work across the analytical lifecycle — from research design and data engineering to advanced modelling, visualisation and deployment — to help organisations make confident, evidence-informed decisions.</p><a className="text-link" href="#approach">Discover the approach <ArrowUpRight size={16}/></a></div></div></section>
+<section className="intro section-pad" aria-labelledby="opportunity-title">
+  <div className="container opportunity-layout">
+    <aside className="opportunity-aside">
+      <span className="opportunity-number">01</span>
+      <span className="opportunity-rule"/>
+      <span className="section-kicker">THE OPPORTUNITY</span>
+      <p>Turning information into meaningful progress.</p>
+    </aside>
+    <div className="opportunity-main">
+      <div className="opportunity-heading">
+        <span className="opportunity-eyebrow">WHY DATA & ANALYTICS MATTER</span>
+        <h2 id="opportunity-title">Better questions.<br/><span>Stronger evidence.</span></h2>
+      </div>
+      <div className="opportunity-detail">
+        <p className="intro-text">Data creates value when it is transformed into knowledge people can act on. I work across the analytical lifecycle — from research design and data engineering to advanced modelling, visualisation and deployment — to help organisations make confident, evidence-informed decisions.</p>
+        <a className="text-link" href="#approach">Discover the approach <ArrowUpRight size={16}/></a>
+      </div>
+      <div className="opportunity-principles">
+        <div><span>01</span><strong>Research-led</strong><small>Sound methods and credible evidence.</small></div>
+        <div><span>02</span><strong>End-to-end</strong><small>From data foundations to deployment.</small></div>
+        <div><span>03</span><strong>Decision-focused</strong><small>Practical outputs people can use.</small></div>
+      </div>
+    </div>
+  </div>
+</section>
 <section className="credibility-band" id="credibility"><div className="container credibility-inner"><div><span className="credibility-kicker">RESEARCH-LED EXPERTISE</span><strong>Advanced analytical methods</strong><small>Spatial statistics · Applied statistics · Machine learning</small></div><div><span className="credibility-kicker">MULTIDISCIPLINARY EXPERIENCE</span><strong>Research & development contexts</strong><small>Agriculture · Climate · Livestock · Public health</small></div><div><span className="credibility-kicker">END-TO-END DELIVERY</span><strong>From evidence to implementation</strong><small>Research design · Analytics · Digital products</small></div></div></section>
 <section className="solutions section-pad" id="solutions"><div className="container"><div className="section-head"><div><div className="section-kicker">02 / CONSULTANCY SOLUTIONS</div><h2>Clear solutions to<br/><span>complex data challenges.</span></h2></div><p>Engage specialist support around the decision or research challenge—not just a particular tool or technology.</p></div><div className="solution-grid">
 <article className="solution-card"><span>01 / RESEARCH & EVIDENCE</span><h3>Analytics & Research Consultancy</h3><p>Research design, statistical analysis, experimental methods, longitudinal modelling and scientific reporting.</p><a href="#contact">Discuss research support <ArrowUpRight size={15}/></a></article>
