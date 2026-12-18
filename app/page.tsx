@@ -63,20 +63,36 @@ return <main id="top" tabIndex={-1}>
 <p className="hero-lede">Research-led data science, statistical modelling and digital solutions for organisations working across development, agriculture and the environment.</p>
 <div className="hero-actions"><a className="button button-primary" href="#work">View selected work <ArrowUpRight size={17}/></a><a className="button button-ghost" href="#contact">Discuss a project <ChevronRight size={17}/></a></div>
 </div>
-<div className="hero-process" aria-label="Five-stage analytical workflow from data acquisition to decision-ready outputs">
-  <div className="hero-process-heading">
-    <div><span className="hero-process-overline">HOW THE WORK FLOWS</span><strong>From evidence to implementation</strong></div>
-    <span className="hero-process-index">01 — 05</span>
+<div className="hero-process" aria-label="Five-stage analytical workflow from data acquisition to decision-ready outputs" style={{width:"100%",maxWidth:540,margin:"0 0 0 auto",padding:"25px 25px 18px",border:"1px solid rgba(222,239,235,.22)",borderRadius:12,background:"linear-gradient(150deg,rgba(7,43,58,.96),rgba(5,31,47,.94))",boxShadow:"0 24px 60px rgba(0,13,25,.28)"}}>
+  <div style={{display:"flex",alignItems:"flex-start",justifyContent:"space-between",gap:14,paddingBottom:17,borderBottom:"1px solid rgba(220,241,236,.16)"}}>
+    <div style={{display:"flex",flexDirection:"column",gap:7}}>
+      <span style={{color:"#9bd8b0",font:"9px var(--mono)",letterSpacing:"1.5px"}}>THE ANALYTICAL WORKFLOW</span>
+      <strong style={{color:"#f4f8f6",font:"600 17px var(--display)"}}>From evidence to implementation</strong>
+    </div>
+    <span style={{padding:"6px 8px",border:"1px solid rgba(155,216,176,.3)",borderRadius:4,color:"#a9cbbd",font:"8px var(--mono)",whiteSpace:"nowrap"}}>01 — 05</span>
   </div>
-  <div className="hero-workflow">
-    <div className="hero-workflow-step"><span className="hero-workflow-number">01</span><span className="hero-workflow-icon"><Database size={17}/></span><div><strong>Data acquisition</strong><small>Research, field, geospatial & operational data</small></div><span className="hero-workflow-state">INPUT</span></div>
-    <div className="hero-workflow-step"><span className="hero-workflow-number">02</span><span className="hero-workflow-icon"><Layers3 size={17}/></span><div><strong>Engineering & quality</strong><small>Integrate, harmonise, clean & validate</small></div><span className="hero-workflow-state">FOUNDATION</span></div>
-    <div className="hero-workflow-step"><span className="hero-workflow-number">03</span><span className="hero-workflow-icon"><BrainCircuit size={17}/></span><div><strong>Analytical modelling</strong><small>Statistics, machine learning & spatial methods</small></div><span className="hero-workflow-state">ANALYSIS</span></div>
-    <div className="hero-workflow-step"><span className="hero-workflow-number">04</span><span className="hero-workflow-icon"><FlaskConical size={17}/></span><div><strong>Validation & interpretation</strong><small>Evaluate performance, explain results & uncertainty</small></div><span className="hero-workflow-state">ASSURANCE</span></div>
-    <div className="hero-workflow-step"><span className="hero-workflow-number">05</span><span className="hero-workflow-icon"><Target size={17}/></span><div><strong>Decision-ready outputs</strong><small>Dashboards, reports, models & digital tools</small></div><span className="hero-workflow-state">IMPACT</span></div>
+  <div style={{display:"flex",flexDirection:"column",padding:"9px 0 7px"}}>
+    {[
+      {n:"01",icon:<Database size={17}/>,title:"Data acquisition",desc:"Research, field, geospatial and operational data"},
+      {n:"02",icon:<Layers3 size={17}/>,title:"Engineering & quality",desc:"Integration, harmonisation, cleaning and validation"},
+      {n:"03",icon:<BrainCircuit size={17}/>,title:"Analytical modelling",desc:"Statistics, machine learning and spatial methods"},
+      {n:"04",icon:<FlaskConical size={17}/>,title:"Validation & interpretation",desc:"Performance evaluation, interpretation and uncertainty"},
+      {n:"05",icon:<Target size={17}/>,title:"Decision-ready outputs",desc:"Dashboards, reports, models and digital tools"}
+    ].map((step,index)=>(
+      <div key={step.n} style={{display:"grid",gridTemplateColumns:"27px 36px minmax(0,1fr)",alignItems:"center",columnGap:11,minHeight:66,padding:"8px 0",borderBottom:index===4?"none":"1px solid rgba(220,241,236,.10)"}}>
+        <span style={{color:"#9bd8b0",font:"10px var(--mono)"}}>{step.n}</span>
+        <span style={{width:36,height:36,display:"grid",placeItems:"center",borderRadius:8,color:"#a9dfbb",background:"rgba(143,211,165,.11)",border:"1px solid rgba(160,223,192,.23)"}}>{step.icon}</span>
+        <span style={{display:"flex",flexDirection:"column",gap:4,minWidth:0}}>
+          <strong style={{color:"#f4f8f6",font:"600 12px var(--display)",lineHeight:1.35}}>{step.title}</strong>
+          <small style={{color:"#b5c9cb",font:"10px/1.45 var(--sans)"}}>{step.desc}</small>
+        </span>
+      </div>
+    ))}
   </div>
-  <div className="hero-process-footer"><span>RESEARCH-LED</span><span>REPRODUCIBLE</span><span>BUILT FOR USE</span></div>
-</div>
+  <div style={{display:"flex",justifyContent:"space-between",gap:8,paddingTop:14,borderTop:"1px solid rgba(220,241,236,.15)",color:"#a6c1bf",font:"8px var(--mono)",letterSpacing:"1px"}}>
+    <span>RESEARCH-LED</span><span>REPRODUCIBLE</span><span>BUILT FOR USE</span>
+  </div>
+</div>>
 </div></section>
 <section className="intro section-pad"><div className="container intro-grid"><div className="section-kicker">01 / THE OPPORTUNITY</div><div><h2>Better questions.<br/><span>Stronger evidence.</span></h2><p className="intro-text">Data creates value when it is transformed into knowledge people can act on. I work across the analytical lifecycle — from research design and data engineering to advanced modelling, visualisation and deployment — to help organisations make confident, evidence-informed decisions.</p><a className="text-link" href="#approach">Discover the approach <ArrowUpRight size={16}/></a></div></div></section>
 <section className="credibility-band" id="credibility"><div className="container credibility-inner"><div><span className="credibility-kicker">RESEARCH-LED EXPERTISE</span><strong>Advanced analytical methods</strong><small>Spatial statistics · Applied statistics · Machine learning</small></div><div><span className="credibility-kicker">MULTIDISCIPLINARY EXPERIENCE</span><strong>Research & development contexts</strong><small>Agriculture · Climate · Livestock · Public health</small></div><div><span className="credibility-kicker">END-TO-END DELIVERY</span><strong>From evidence to implementation</strong><small>Research design · Analytics · Digital products</small></div></div></section>
