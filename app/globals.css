@@ -1613,3 +1613,79 @@ a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #8fd
   .site-header .menu-toggle{width:44px;height:44px;min-width:44px;min-height:44px;flex-basis:44px}
 }
 @media(prefers-reduced-motion:reduce){.site-header .nav,.site-header .menu-toggle{transition:none!important}}
+
+
+/* Homepage hero: simplified, editorial layout */
+.hero-reworked,
+.hero-reworked.hero-showcase{min-height:620px;background:#082f43}
+.hero-reworked .hero-photo-rotator:after{
+  background:linear-gradient(90deg,rgba(3,25,39,.88) 0%,rgba(4,32,45,.72) 58%,rgba(4,35,46,.58) 100%),
+             linear-gradient(0deg,rgba(3,24,37,.42),rgba(2,28,42,.16));
+}
+.hero-reworked>.hero-grid,
+.hero-reworked:before,
+.hero-reworked:after{display:none}
+.hero-reworked .hero-inner{
+  display:flex;align-items:center;min-height:620px;
+  padding-top:82px;padding-bottom:82px;
+}
+.hero-reworked .hero-copy{width:100%;max-width:790px;padding:0}
+.hero-reworked .hero-eyebrow{
+  margin:0 0 27px;color:#dce9e8;font:500 11px var(--mono);
+  letter-spacing:2px;text-transform:uppercase
+}
+.hero-reworked .hero-eyebrow:before{
+  content:"";display:inline-block;width:30px;height:2px;
+  margin:0 12px 3px 0;background:#8fd3a5
+}
+.hero-reworked h1{
+  max-width:790px;margin:0 0 24px;
+  font:650 clamp(48px,6.2vw,76px)/1.06 var(--display);
+  letter-spacing:-3.5px;color:#fff
+}
+.hero-reworked h1 em{color:#9bd8b0;font-style:normal}
+.hero-reworked .hero-lede{
+  max-width:620px;margin:0;color:#e0e9ed;
+  font-size:17px;line-height:1.8
+}
+.hero-reworked .hero-actions{gap:14px;margin-top:34px}
+.hero-reworked .hero-actions .button{
+  min-height:50px;padding:0 21px;border-radius:5px;font-size:13px
+}
+.hero-reworked .button-primary{
+  color:#082b35;background:#a4d9b4;border-color:#a4d9b4;
+  box-shadow:none
+}
+.hero-reworked .button-primary:hover{background:#b9e7c5}
+.hero-reworked .button-ghost{
+  color:#fff;background:rgba(5,32,47,.2);
+  border:1px solid rgba(255,255,255,.55)
+}
+.hero-reworked .button-ghost:hover{background:rgba(255,255,255,.1)}
+@media(max-width:760px){
+  .hero-reworked,.hero-reworked.hero-showcase{min-height:560px}
+  .hero-reworked .hero-inner{
+    min-height:560px;padding-top:76px;padding-bottom:76px
+  }
+  .hero-reworked .hero-copy{max-width:100%}
+  .hero-reworked .hero-eyebrow{font-size:9px;letter-spacing:1.3px;margin-bottom:22px}
+  .hero-reworked h1{
+    max-width:600px;font-size:clamp(42px,10vw,56px);
+    line-height:1.08;letter-spacing:-2px;margin-bottom:20px
+  }
+  .hero-reworked .hero-lede{font-size:15px;line-height:1.7;max-width:540px}
+  .hero-reworked .hero-actions{margin-top:27px;gap:10px}
+  .hero-reworked .hero-actions .button{min-height:48px;padding:0 15px;font-size:12px}
+  .hero-reworked .hero-photo-rotator:after{
+    background:linear-gradient(90deg,rgba(3,25,39,.88),rgba(4,32,45,.7)),
+               linear-gradient(0deg,rgba(3,24,37,.48),rgba(2,28,42,.2))
+  }
+}
+@media(max-width:420px){
+  .hero-reworked .hero-actions{align-items:stretch;flex-direction:column;max-width:260px}
+  .hero-reworked .hero-actions .button{width:100%}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-reworked .hero-photo{animation:none;opacity:0}
+  .hero-reworked .hero-photo-agriculture{opacity:1}
+}
