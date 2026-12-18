@@ -1971,3 +1971,17 @@ body{color:#243b49;background:#fff}
 @media(prefers-reduced-motion:reduce){
  *,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
 }
+
+
+/* Portfolio cards: keep the homepage overview concise while retaining full project evidence */
+.case-study{display:block;padding:14px 0 0;border-top:1px solid #e8edf2}
+.case-study>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:38px;color:#176b49;font:600 11px/1.4 var(--sans);cursor:pointer;list-style:none}
+.case-study>summary::-webkit-details-marker{display:none}
+.case-study>summary:after{content:"+";display:grid;place-items:center;width:23px;height:23px;flex:0 0 23px;border:1px solid #cbded2;border-radius:50%;color:#176b49;font:16px/1 var(--sans);transition:transform .2s ease,background .2s ease}
+.case-study[open]>summary:after{content:"−";background:#edf5ef}
+.case-study>summary:hover{color:#0b4e34}
+.case-study-details{display:grid;gap:15px;padding:13px 0 5px}
+.case-study-details>div{min-width:0}
+.case-study-details strong{display:block;margin-bottom:6px;color:#3978b5;font:9px var(--mono);letter-spacing:1px}
+.case-study-details p{margin:0;color:#68798b;font-size:11px;line-height:1.75}
+@media(prefers-reduced-motion:reduce){.case-study>summary:after{transition:none}}
