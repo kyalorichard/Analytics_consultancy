@@ -63,16 +63,19 @@ return <main id="top" tabIndex={-1}>
 <p className="hero-lede">Research-led data science, statistical modelling and digital solutions for organisations working across development, agriculture and the environment.</p>
 <div className="hero-actions"><a className="button button-primary" href="#work">View selected work <ArrowUpRight size={17}/></a><a className="button button-ghost" href="#contact">Discuss a project <ChevronRight size={17}/></a></div>
 </div>
-<div className="hero-process" aria-label="Simple analytics process: data, insight, decisions">
-  <div className="hero-process-heading"><span>FROM DATA TO IMPACT</span><span className="hero-process-status"><i/> ANALYTICAL APPROACH</span></div>
-  <div className="hero-process-flow">
-    <div className="hero-process-node"><span className="hero-process-icon"><Database size={21}/></span><strong>Data</strong><small>Reliable foundations</small></div>
-    <span className="hero-process-connector" aria-hidden="true"/>
-    <div className="hero-process-node"><span className="hero-process-icon"><BrainCircuit size={21}/></span><strong>Insight</strong><small>Rigorous analysis</small></div>
-    <span className="hero-process-connector" aria-hidden="true"/>
-    <div className="hero-process-node"><span className="hero-process-icon"><Target size={21}/></span><strong>Decisions</strong><small>Practical outcomes</small></div>
+<div className="hero-process" aria-label="Five-stage analytical workflow from data acquisition to decision-ready outputs">
+  <div className="hero-process-heading">
+    <div><span className="hero-process-overline">HOW THE WORK FLOWS</span><strong>From evidence to implementation</strong></div>
+    <span className="hero-process-index">01 — 05</span>
   </div>
-  <div className="hero-process-footer"><span>STATISTICS</span><span>DATA SCIENCE & AI</span><span>GEOSPATIAL</span></div>
+  <div className="hero-workflow">
+    <div className="hero-workflow-step"><span className="hero-workflow-number">01</span><span className="hero-workflow-icon"><Database size={17}/></span><div><strong>Data acquisition</strong><small>Research, field, geospatial & operational data</small></div><span className="hero-workflow-state">INPUT</span></div>
+    <div className="hero-workflow-step"><span className="hero-workflow-number">02</span><span className="hero-workflow-icon"><Layers3 size={17}/></span><div><strong>Engineering & quality</strong><small>Integrate, harmonise, clean & validate</small></div><span className="hero-workflow-state">FOUNDATION</span></div>
+    <div className="hero-workflow-step"><span className="hero-workflow-number">03</span><span className="hero-workflow-icon"><BrainCircuit size={17}/></span><div><strong>Analytical modelling</strong><small>Statistics, machine learning & spatial methods</small></div><span className="hero-workflow-state">ANALYSIS</span></div>
+    <div className="hero-workflow-step"><span className="hero-workflow-number">04</span><span className="hero-workflow-icon"><FlaskConical size={17}/></span><div><strong>Validation & interpretation</strong><small>Evaluate performance, explain results & uncertainty</small></div><span className="hero-workflow-state">ASSURANCE</span></div>
+    <div className="hero-workflow-step"><span className="hero-workflow-number">05</span><span className="hero-workflow-icon"><Target size={17}/></span><div><strong>Decision-ready outputs</strong><small>Dashboards, reports, models & digital tools</small></div><span className="hero-workflow-state">IMPACT</span></div>
+  </div>
+  <div className="hero-process-footer"><span>RESEARCH-LED</span><span>REPRODUCIBLE</span><span>BUILT FOR USE</span></div>
 </div>
 </div></section>
 <section className="intro section-pad"><div className="container intro-grid"><div className="section-kicker">01 / THE OPPORTUNITY</div><div><h2>Better questions.<br/><span>Stronger evidence.</span></h2><p className="intro-text">Data creates value when it is transformed into knowledge people can act on. I work across the analytical lifecycle — from research design and data engineering to advanced modelling, visualisation and deployment — to help organisations make confident, evidence-informed decisions.</p><a className="text-link" href="#approach">Discover the approach <ArrowUpRight size={16}/></a></div></div></section>
