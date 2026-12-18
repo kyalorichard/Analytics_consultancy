@@ -55,23 +55,14 @@ setForm({name:"",email:"",organisation:"",service:"AI & Machine Learning",messag
 return <main id="top" tabIndex={-1}>
 <a className="skip-link" href="#top">Skip to main content</a>
 <SiteHeader/>
-<section className="hero hero-showcase hero-reworked"><div className="hero-photo-rotator" aria-hidden="true"><div className="hero-photo hero-photo-agriculture"/><div className="hero-photo hero-photo-ai"/><div className="hero-photo hero-photo-geospatial"/><div className="hero-photo hero-photo-data"/><div className="hero-photo hero-photo-climate"/></div><div className="hero-grid" aria-hidden="true"/><div className="hero-grid" aria-hidden="true"/>
+<section className="hero hero-showcase hero-reworked" aria-labelledby="home-hero-title">
+<div className="hero-photo-rotator" aria-hidden="true"><div className="hero-photo hero-photo-agriculture"/><div className="hero-photo hero-photo-ai"/><div className="hero-photo hero-photo-geospatial"/><div className="hero-photo hero-photo-data"/><div className="hero-photo hero-photo-climate"/></div>
 <div className="container hero-inner"><div className="hero-copy">
-<div className="eyebrow light"><span/> INDEPENDENT ANALYTICS CONSULTANCY <i/> DATA · AI · GEOSPATIAL</div>
-<h1>Better data. <em>Clearer decisions.</em><br/>Stronger, more resilient systems.</h1>
-<p className="hero-lede">I help research institutions, development organisations and businesses turn complex data into reliable evidence, intelligent tools and practical solutions across agriculture, climate resilience and livelihoods.</p>
-<div className="hero-specialisms"><span>Statistical modelling</span><span>Data science & AI</span><span>Geospatial intelligence</span><span>Research & decision support</span></div>
-<div className="hero-actions"><a className="button button-primary" href="#work">Explore selected work <ArrowUpRight size={17}/></a><a className="button button-ghost" href="#contact">Discuss a project <ChevronRight size={17}/></a></div>
-<div className="hero-note"><span className="note-line"/>Scientific rigour. Practical solutions. Measurable value.</div>
-</div>
-<div className="home-hero-visual" aria-label="Illustration of a research-to-decision analytics workflow">
-<div className="hero-visual-topline"><span>ANALYTICS DELIVERY SYSTEM</span><span><i/> ACTIVE WORKFLOW</span></div>
-<div className="hero-visual-network" aria-hidden="true"><div className="hero-network-ring ring-one"/><div className="hero-network-ring ring-two"/><div className="hero-network-core"><span>RK</span><small>ANALYTICS</small></div><span className="hero-network-node node-data">DATA</span><span className="hero-network-node node-model">MODEL</span><span className="hero-network-node node-insight">INSIGHT</span><span className="hero-network-node node-impact">IMPACT</span></div>
-<div className="hero-visual-metrics"><div><span>01 / UNDERSTAND</span><strong>Research questions</strong><small>Context · evidence · scope</small></div><div><span>02 / ANALYSE</span><strong>Methods & models</strong><small>Statistics · AI · spatial data</small></div><div><span>03 / DELIVER</span><strong>Decision support</strong><small>Insights · tools · systems</small></div></div>
-<div className="hero-visual-foot"><span>REPRODUCIBLE METHODS</span><span>VALIDATED OUTPUTS</span><span>APPLIED IMPACT</span></div>
-</div>
-<div className="hero-bottom"><span>RESEARCH-LED ANALYTICS</span><span>AGRICULTURE · CLIMATE · DEVELOPMENT</span><span>EAST AFRICA · GLOBAL COLLABORATION</span></div>
-</div></section>
+<p className="hero-eyebrow">INDEPENDENT DATA & ANALYTICS CONSULTANCY</p>
+<h1 id="home-hero-title">Turning complex data into <em>clear decisions.</em></h1>
+<p className="hero-lede">Research-led data science, statistical modelling and digital solutions for organisations working across development, agriculture and the environment.</p>
+<div className="hero-actions"><a className="button button-primary" href="#work">View selected work <ArrowUpRight size={17}/></a><a className="button button-ghost" href="#contact">Discuss a project <ChevronRight size={17}/></a></div>
+</div></div></section>
 <section className="intro section-pad"><div className="container intro-grid"><div className="section-kicker">01 / THE OPPORTUNITY</div><div><h2>Better questions.<br/><span>Stronger evidence.</span></h2><p className="intro-text">Data creates value when it is transformed into knowledge people can act on. I work across the analytical lifecycle — from research design and data engineering to advanced modelling, visualisation and deployment — to help organisations make confident, evidence-informed decisions.</p><a className="text-link" href="#approach">Discover the approach <ArrowUpRight size={16}/></a></div></div></section>
 <section className="credibility-band" id="credibility"><div className="container credibility-inner"><div><span className="credibility-kicker">RESEARCH-LED EXPERTISE</span><strong>Advanced analytical methods</strong><small>Spatial statistics · Applied statistics · Machine learning</small></div><div><span className="credibility-kicker">MULTIDISCIPLINARY EXPERIENCE</span><strong>Research & development contexts</strong><small>Agriculture · Climate · Livestock · Public health</small></div><div><span className="credibility-kicker">END-TO-END DELIVERY</span><strong>From evidence to implementation</strong><small>Research design · Analytics · Digital products</small></div></div></section>
 <section className="solutions section-pad" id="solutions"><div className="container"><div className="section-head"><div><div className="section-kicker">02 / CONSULTANCY SOLUTIONS</div><h2>Clear solutions to<br/><span>complex data challenges.</span></h2></div><p>Engage specialist support around the decision or research challenge—not just a particular tool or technology.</p></div><div className="solution-grid">
