@@ -62,7 +62,19 @@ return <main id="top" tabIndex={-1}>
 <h1 id="home-hero-title">Turning complex data into <em>clear decisions.</em></h1>
 <p className="hero-lede">Research-led data science, statistical modelling and digital solutions for organisations working across development, agriculture and the environment.</p>
 <div className="hero-actions"><a className="button button-primary" href="#work">View selected work <ArrowUpRight size={17}/></a><a className="button button-ghost" href="#contact">Discuss a project <ChevronRight size={17}/></a></div>
-</div></div></section>
+</div>
+<div className="hero-process" aria-label="Simple analytics process: data, insight, decisions">
+  <div className="hero-process-heading"><span>FROM DATA TO IMPACT</span><span className="hero-process-status"><i/> ANALYTICAL APPROACH</span></div>
+  <div className="hero-process-flow">
+    <div className="hero-process-node"><span className="hero-process-icon"><Database size={21}/></span><strong>Data</strong><small>Reliable foundations</small></div>
+    <span className="hero-process-connector" aria-hidden="true"/>
+    <div className="hero-process-node"><span className="hero-process-icon"><BrainCircuit size={21}/></span><strong>Insight</strong><small>Rigorous analysis</small></div>
+    <span className="hero-process-connector" aria-hidden="true"/>
+    <div className="hero-process-node"><span className="hero-process-icon"><Target size={21}/></span><strong>Decisions</strong><small>Practical outcomes</small></div>
+  </div>
+  <div className="hero-process-footer"><span>STATISTICS</span><span>DATA SCIENCE & AI</span><span>GEOSPATIAL</span></div>
+</div>
+</div></section>
 <section className="intro section-pad"><div className="container intro-grid"><div className="section-kicker">01 / THE OPPORTUNITY</div><div><h2>Better questions.<br/><span>Stronger evidence.</span></h2><p className="intro-text">Data creates value when it is transformed into knowledge people can act on. I work across the analytical lifecycle — from research design and data engineering to advanced modelling, visualisation and deployment — to help organisations make confident, evidence-informed decisions.</p><a className="text-link" href="#approach">Discover the approach <ArrowUpRight size={16}/></a></div></div></section>
 <section className="credibility-band" id="credibility"><div className="container credibility-inner"><div><span className="credibility-kicker">RESEARCH-LED EXPERTISE</span><strong>Advanced analytical methods</strong><small>Spatial statistics · Applied statistics · Machine learning</small></div><div><span className="credibility-kicker">MULTIDISCIPLINARY EXPERIENCE</span><strong>Research & development contexts</strong><small>Agriculture · Climate · Livestock · Public health</small></div><div><span className="credibility-kicker">END-TO-END DELIVERY</span><strong>From evidence to implementation</strong><small>Research design · Analytics · Digital products</small></div></div></section>
 <section className="solutions section-pad" id="solutions"><div className="container"><div className="section-head"><div><div className="section-kicker">02 / CONSULTANCY SOLUTIONS</div><h2>Clear solutions to<br/><span>complex data challenges.</span></h2></div><p>Engage specialist support around the decision or research challenge—not just a particular tool or technology.</p></div><div className="solution-grid">
