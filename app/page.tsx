@@ -92,7 +92,7 @@ return <main id="top" tabIndex={-1}>
   <div style={{display:"flex",justifyContent:"space-between",gap:8,paddingTop:14,borderTop:"1px solid rgba(220,241,236,.15)",color:"#a6c1bf",font:"8px var(--mono)",letterSpacing:"1px"}}>
     <span>RESEARCH-LED</span><span>REPRODUCIBLE</span><span>BUILT FOR USE</span>
   </div>
-</div>>
+</div>
 </div></section>
 <section className="intro section-pad"><div className="container intro-grid"><div className="section-kicker">01 / THE OPPORTUNITY</div><div><h2>Better questions.<br/><span>Stronger evidence.</span></h2><p className="intro-text">Data creates value when it is transformed into knowledge people can act on. I work across the analytical lifecycle — from research design and data engineering to advanced modelling, visualisation and deployment — to help organisations make confident, evidence-informed decisions.</p><a className="text-link" href="#approach">Discover the approach <ArrowUpRight size={16}/></a></div></div></section>
 <section className="credibility-band" id="credibility"><div className="container credibility-inner"><div><span className="credibility-kicker">RESEARCH-LED EXPERTISE</span><strong>Advanced analytical methods</strong><small>Spatial statistics · Applied statistics · Machine learning</small></div><div><span className="credibility-kicker">MULTIDISCIPLINARY EXPERIENCE</span><strong>Research & development contexts</strong><small>Agriculture · Climate · Livestock · Public health</small></div><div><span className="credibility-kicker">END-TO-END DELIVERY</span><strong>From evidence to implementation</strong><small>Research design · Analytics · Digital products</small></div></div></section>
