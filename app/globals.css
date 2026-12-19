@@ -2141,3 +2141,15 @@ body{color:#243b49;background:#fff}
  .editorial-note{margin-top:24px;padding:13px 15px}
 }
 @media(prefers-reduced-motion:reduce){.portfolio-case-art *{animation:none!important;transition:none!important}}
+
+
+/* Portfolio index: progressive disclosure for technical case-study detail */
+.portfolio-case-details{margin:1.35rem 0 1rem;border-top:1px solid var(--line,rgba(31,55,45,.14));border-bottom:1px solid var(--line,rgba(31,55,45,.14));}
+.portfolio-case-details>summary{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:3.25rem;padding:.85rem .1rem;cursor:pointer;list-style:none;color:var(--ink,#18372c);font-size:.88rem;font-weight:650;letter-spacing:.005em;}
+.portfolio-case-details>summary::-webkit-details-marker{display:none;}
+.portfolio-case-details>summary::after{content:"+";display:grid;place-items:center;width:1.7rem;height:1.7rem;flex:0 0 1.7rem;border:1px solid currentColor;border-radius:50%;font-size:1.1rem;font-weight:400;transition:transform .2s ease;}
+.portfolio-case-details[open]>summary::after{content:"−";transform:rotate(180deg);}
+.portfolio-case-details>summary:hover{color:var(--accent,#477b61);}
+.portfolio-case-details>summary:focus-visible{outline:2px solid var(--accent,#477b61);outline-offset:4px;border-radius:3px;}
+.portfolio-case-details .expanded-case-grid{padding:.2rem 0 .65rem;}
+@media(prefers-reduced-motion:reduce){.portfolio-case-details>summary::after{transition:none;}}
