@@ -84,12 +84,12 @@ export default function CaseStudies(){return <main className="editorial-page">
         <span>{s.type}</span>
         <h2><Link href={`/case-studies/${studySlugs[s.n]}`}>{s.title}</Link></h2>
         <p className="expanded-case-summary">{s.summary}</p>
-        <div className="expanded-case-grid">
+        <details className="portfolio-case-details"><summary>Explore challenge, data, methods &amp; evidence</summary><div className="expanded-case-grid">
           <div><h3>Challenge</h3><p>{s.problem}</p></div>
           <div><h3>Data & analytical scope</h3><p>{s.scope}</p></div>
           <div><h3>Methods & analytical approach</h3><p>{s.method}</p></div>
           <div><h3>Outputs & evidence</h3><p>{s.outputs}</p></div>
-        </div>
+        </div></details>
         <div className="expanded-case-tools">{s.tools}</div><p className="case-study-service-link"><Link href={`/case-studies/${studySlugs[s.n]}`}>Read full case study: methods, workflow and results ↗</Link></p>
         <p className="case-study-service-link">Related service: <Link href={s.service}>{s.serviceLabel} ↗</Link></p>
       </div>
